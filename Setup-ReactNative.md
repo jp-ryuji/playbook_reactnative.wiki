@@ -34,6 +34,11 @@
   ```
   $ npm install —save redux react-redux
   ```
+  - Install firebase if needed
+  ```
+  $ npm install --save firebase
+  # https://www.udemy.com/the-complete-react-native-and-redux-course/learn/v4/t/lecture/5870356?start=0 2:40
+  ```
 
   - To run your app on iOS:
   ```
