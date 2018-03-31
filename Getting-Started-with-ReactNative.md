@@ -5,10 +5,10 @@
   - [Troubleshooting](https://rallycoding.com/blog/troubleshooting-react-native-startup/)
   - Contents
     - manager branch
-      - Login using Redux and Redux Thunk (with Spinner and Error) 
+      - Login using [Redux](https://redux.js.org/) and [Redux Thunk](https://github.com/gaearon/redux-thunk) (with Spinner and Error) 
       - CRUD
       - Send Text
-      - Navigation
+      - Navigation using [React Native Router](https://github.com/aksonov/react-native-router-flux)
       - Modal（Overlay）
 
 - pluralsight
