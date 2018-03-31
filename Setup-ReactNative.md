@@ -22,17 +22,19 @@
   $ git commit -m 'Add default react-native'
 
   $ npm install
-
+  ```
+  - Setup eslint
+  - Install redux if needed
+  ```
+  $ npm install —save redux react-redux
+  ```
+  - Initial setup
+  ```
   $ rm App.js
 
   $ mkdir -p src/components
 
   $ vi src/App.js
-  ```
-
-  - Install redux if needed
-  ```
-  $ npm install —save redux react-redux
   ```
   - Install firebase if needed
   ```
