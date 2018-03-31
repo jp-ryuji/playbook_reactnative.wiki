@@ -5,7 +5,7 @@
   - [Troubleshooting](https://rallycoding.com/blog/troubleshooting-react-native-startup/)
   - Contents
     - manager branch
-      - Login
+      - Login using Redux and Redux Thunk (with Spinner and Error) 
       - CRUD
       - Send Text
       - Navigation
