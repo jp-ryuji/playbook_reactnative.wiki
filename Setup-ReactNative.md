@@ -30,6 +30,11 @@
   $ vi src/App.js
   ```
 
+  - Install redux if needed
+  ```
+  $ npm install —save redux react-redux
+  ```
+
   - To run your app on iOS:
   ```
    cd <react_native_dir>
