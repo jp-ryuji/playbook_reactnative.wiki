@@ -1,6 +1,17 @@
 ### Tutorial
-https://www.udemy.com/the-complete-react-native-and-redux-course/learn/v4/overview
-> 16h in total. Speed up 1.5x or 2.0x if you can.
+- [Course on Udemy](https://www.udemy.com/the-complete-react-native-and-redux-course/learn/v4/overview)
+  > 16h in total. Speed up 1.5x or 2.0x if you can.
+  - [Sample Code](https://github.com/StephenGrider/ReactNativeReduxCasts)
+  - [Troubleshooting](https://rallycoding.com/blog/troubleshooting-react-native-startup/)
+  - Contents
+    - manager branch
+      - Login
+      - CRUD
+      - Send Text
+      - Navigation
+      - Modal（Overlay）
+
+- pluralsight
 
 ### References
 https://facebook.github.io/react-native/docs/getting-started.html
@@ -12,4 +23,19 @@ https://facebook.github.io/react-native/docs/getting-started.html
   - [React Native components gallery](http://necolas.github.io/react-native-web/storybook/?selectedKind=Components&selectedStory=CheckBox&full=0&addons=0&stories=1&panelRight=0)
   - [Storybook Examples](https://storybook.js.org/examples/)
 
+### ESlint
+https://github.com/facebook/react-native/blob/master/.eslintrc
+- [ESLint + Sublime Text 3](https://www.udemy.com/the-complete-react-native-and-redux-course/learn/v4/t/lecture/5744876?start=15)
+- [ESLint + VSCode](https://www.udemy.com/the-complete-react-native-and-redux-course/learn/v4/t/lecture/5744878?start=15)
+
 ### Flexbox
+
+### UI
+- Material-UI
+
+### Debug
+```
+Cmd - D
+or
+debugger;
+```
