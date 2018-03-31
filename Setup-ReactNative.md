@@ -1,0 +1,47 @@
+### Required software
+- xcode
+- homebrew
+- node/npm
+- watchman
+- react-native-cli
+
+### Create a ReactNative app
+  ```
+  $ app_name='<your_app_name>'
+
+  $ react-native init ${app_name}
+
+  $ cd ${app_name}
+
+  $ git init
+
+  $ git commit --allow-empty -m "Initial commit"
+
+  $ git add .
+
+  $ git commit -m 'Add default react-native'
+
+  $ npm install
+
+  $ rm App.js
+
+  $ mkdir -p src/components
+
+  $ vi src/App.js
+  ```
+
+  - To run your app on iOS:
+  ```
+   cd <react_native_dir>
+   react-native run-ios
+   - or -
+   Open ios/react_native_udemy.xcodeproj in Xcode
+   Hit the Run button
+  ```
+  - To run your app on Android:
+  ```
+   cd <react_native_dir>
+   Have an Android emulator running (quickest way to get started), or a device connected
+   react-native run-android
+  ```
+***
