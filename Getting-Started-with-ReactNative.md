@@ -9,7 +9,7 @@
       - CRUD
       - Send Text using [React Native Communications](https://github.com/anarchicknight/react-native-communications)
       - Navigation using [React Native Router](https://github.com/aksonov/react-native-router-flux)
-      - Modal（Overlay）
+      - Modal（Overlay） with confirmation
 
 - pluralsight
 
