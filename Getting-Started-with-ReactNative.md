@@ -4,6 +4,14 @@
   - [Sample Code](https://github.com/StephenGrider/ReactNativeReduxCasts)
   - [Troubleshooting](https://rallycoding.com/blog/troubleshooting-react-native-startup/)
   - Contents
+    - albums ([Official Sample Code](https://github.com/StephenGrider/ReactNativeReduxCasts/tree/master/albums) / [My Sample Code](https://github.com/jp-ryuji/ReactNativeReduxCasts_Albums))
+      - props (children)
+        - props is for parents to child communication
+      - state, setState
+        - state is for components internal record keeping
+        - Only class components can access the state
+      - State Life Cycle
+      - Functional Component, Class Component
     - manager ([Official Sample Code](https://github.com/StephenGrider/ReactNativeReduxCasts/tree/master/manager) / [My Sample Code](https://github.com/jp-ryuji/ReactNativeReduxCasts_Manager))
       - Login using [Redux](https://redux.js.org/) and [Redux Thunk](https://github.com/gaearon/redux-thunk) (with Spinner and Error) 
       - Firebase as a DataStore
