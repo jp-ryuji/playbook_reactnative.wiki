@@ -31,6 +31,10 @@
   $ git commit -m 'Add default react-native'
 
   $ npm install
+
+  $ git add .
+
+  $ git commit -m 'Run npm install'
   ```
   - Setup eslint
   - Install redux if needed
