@@ -7,7 +7,7 @@
     - manager branch
       - Login using [Redux](https://redux.js.org/) and [Redux Thunk](https://github.com/gaearon/redux-thunk) (with Spinner and Error) 
       - CRUD
-      - Send Text
+      - Send Text using [React Native Communications](https://github.com/anarchicknight/react-native-communications)
       - Navigation using [React Native Router](https://github.com/aksonov/react-native-router-flux)
       - Modal（Overlay）
 
