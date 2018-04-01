@@ -1,5 +1,5 @@
 ### Tutorial
-- [Course on Udemy](https://www.udemy.com/the-complete-react-native-and-redux-course/learn/v4/overview)
+- [Basic Course on Udemy](https://www.udemy.com/the-complete-react-native-and-redux-course/learn/v4/overview)
   > 16h in total. Speed up 1.5x or 2.0x if you can.
   - [Sample Code](https://github.com/StephenGrider/ReactNativeReduxCasts)
   - [Troubleshooting](https://rallycoding.com/blog/troubleshooting-react-native-startup/)
@@ -25,6 +25,9 @@
       - Send Text using [React Native Communications](https://github.com/anarchicknight/react-native-communications)
       - Navigation using [React Native Router](https://github.com/aksonov/react-native-router-flux)
       - Modal（Overlay） with confirmation
+
+- [Advanced Course on Udemy](https://www.udemy.com/react-native-advanced/learn/v4/t/lecture/6837078?start=0)
+  - [Sample Code](https://github.com/StephenGrider/AdvancedReactNative)
 
 - pluralsight
 
