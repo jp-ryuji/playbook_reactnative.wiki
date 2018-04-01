@@ -13,6 +13,9 @@
 
 - pluralsight
 
+### Show cases
+- https://github.com/ReactNativeNews/React-Native-Apps
+
 ### References
 https://facebook.github.io/react-native/docs/getting-started.html
 > You should check out `Components`.
