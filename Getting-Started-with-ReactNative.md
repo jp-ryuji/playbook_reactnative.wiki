@@ -6,6 +6,7 @@
   - Contents
     - manager ([Official Sample Code](https://github.com/StephenGrider/ReactNativeReduxCasts/tree/master/manager) / [My Sample Code](https://github.com/jp-ryuji/ReactNativeReduxCasts_Manager))
       - Login using [Redux](https://redux.js.org/) and [Redux Thunk](https://github.com/gaearon/redux-thunk) (with Spinner and Error) 
+      - Firebase as a DataStore
       - CRUD
       - Send Text using [React Native Communications](https://github.com/anarchicknight/react-native-communications)
       - Navigation using [React Native Router](https://github.com/aksonov/react-native-router-flux)
