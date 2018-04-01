@@ -1,9 +1,18 @@
 ### Required software
 - xcode (The latest one)
-- homebrew
+- [homebrew](https://brew.sh/)
 - node/npm
+  ```
+  $ brew install node
+  ```
 - watchman
+  ```
+  $ brew install watchman
+  ```
 - react-native-cli
+  ```
+  $ npm install -g react-native-cli
+  ```
 
 ### Create a ReactNative app
   ```
