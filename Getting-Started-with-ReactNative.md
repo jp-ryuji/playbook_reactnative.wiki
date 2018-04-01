@@ -15,6 +15,7 @@
 
 ### References
 https://facebook.github.io/react-native/docs/getting-started.html
+> You should check out `Components`.
 
 ### Useful tools
 - [Exponent](https://expo.io/)
