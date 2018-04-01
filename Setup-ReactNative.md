@@ -1,5 +1,5 @@
 ### Required software
-- xcode
+- xcode (The latest one)
 - homebrew
 - node/npm
 - watchman
