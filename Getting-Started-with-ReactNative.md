@@ -13,7 +13,7 @@
 
 - pluralsight
 
-### Show cases
+### Showcases
 - https://github.com/ReactNativeNews/React-Native-Apps
 
 ### References
