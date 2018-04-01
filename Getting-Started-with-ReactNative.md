@@ -4,7 +4,7 @@
   - [Sample Code](https://github.com/StephenGrider/ReactNativeReduxCasts)
   - [Troubleshooting](https://rallycoding.com/blog/troubleshooting-react-native-startup/)
   - Contents
-    - manager branch
+    - manager ([Official Sample Code](https://github.com/StephenGrider/ReactNativeReduxCasts/tree/master/manager) / [My Sample Code](https://github.com/jp-ryuji/ReactNativeReduxCasts_Manager))
       - Login using [Redux](https://redux.js.org/) and [Redux Thunk](https://github.com/gaearon/redux-thunk) (with Spinner and Error) 
       - CRUD
       - Send Text using [React Native Communications](https://github.com/anarchicknight/react-native-communications)
