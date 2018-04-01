@@ -13,6 +13,7 @@
       - State Life Cycle
       - Functional Component, Class Component
       - key
+      - Flexbox
     - manager ([Official Sample Code](https://github.com/StephenGrider/ReactNativeReduxCasts/tree/master/manager) / [My Sample Code](https://github.com/jp-ryuji/ReactNativeReduxCasts_Manager))
       - Login using [Redux](https://redux.js.org/) and [Redux Thunk](https://github.com/gaearon/redux-thunk) (with Spinner and Error) 
       - Firebase as a DataStore
