@@ -12,7 +12,7 @@
         - Only class components can access the state
       - State Life Cycle (e.g. `componentWillMount()`)
       - Functional Component, Class Component
-      - key
+      - key (with map)
       - Flexbox
         - `flex: 1`
     - auth ([Official Sample Code](https://github.com/StephenGrider/ReactNativeReduxCasts/tree/master/auth) / [My Sample Code](https://github.com/jp-ryuji/ReactNativeReduxCasts_Auth))
