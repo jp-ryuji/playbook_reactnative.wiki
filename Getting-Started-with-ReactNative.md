@@ -28,6 +28,10 @@
 
 - [Advanced Course on Udemy](https://www.udemy.com/react-native-advanced/learn/v4/t/lecture/6837078?start=0)
   - [Sample Code](https://github.com/StephenGrider/AdvancedReactNative)
+  - Contents
+    - swipe
+    - one-time-password
+      - Google Cloud Functions
 
 - pluralsight
 
