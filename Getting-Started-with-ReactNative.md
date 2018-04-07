@@ -38,6 +38,7 @@
       - tutorial
       - facebook authentication
       - map
+      - make/clear list
 
 - pluralsight
 
