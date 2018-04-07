@@ -41,7 +41,8 @@
       - push notification
       - make/clear list (To make list, users like/dislike (swipe) a job)
       - fetch data (using indeed API)
-      - navigation
+      - navigation with [React Navigation](https://github.com/react-navigation/react-navigation)
+        > [React Router Native (React Native bindings for React Router)](https://github.com/ReactTraining/react-router/tree/master/packages/react-router-native) might be a better solution. It gets way more stars on github at least.
 
 - pluralsight
 
