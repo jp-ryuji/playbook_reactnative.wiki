@@ -34,6 +34,10 @@
       - Google Cloud Functions
     - firebase-auth
       - [React Native Elements](https://github.com/react-native-training/react-native-elements)
+    - jobs
+      - tutorial
+      - facebook authentication
+      - map
 
 - pluralsight
 
