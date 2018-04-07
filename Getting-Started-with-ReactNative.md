@@ -38,7 +38,7 @@
       - tutorial
       - facebook authentication
       - map
-      - make/clear list
+      - make/clear list (To make list, users like/dislike (swipe) a job)
 
 - pluralsight
 
