@@ -64,6 +64,10 @@ https://facebook.github.io/react-native/docs/getting-started.html
   - [React Native components gallery](http://necolas.github.io/react-native-web/storybook/?selectedKind=Components&selectedStory=CheckBox&full=0&addons=0&stories=1&panelRight=0)
   - [Storybook Examples](https://storybook.js.org/examples/)
 
+### Libraries
+
+- [Awesome React Native](http://www.awesome-react-native.com/)
+
 ### ESlint
 https://github.com/facebook/react-native/blob/master/.eslintrc
 - [ESLint + Sublime Text 3](https://www.udemy.com/the-complete-react-native-and-redux-course/learn/v4/t/lecture/5744876?start=15)
