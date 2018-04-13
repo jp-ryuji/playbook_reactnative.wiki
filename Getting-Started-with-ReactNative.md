@@ -67,6 +67,7 @@ https://facebook.github.io/react-native/docs/getting-started.html
 ### Libraries
 
 - [Awesome React Native](http://www.awesome-react-native.com/)
+- [npm](https://www.npmjs.com/search?q=react-native&page=1&ranking=optimal)
 
 ### ESlint
 https://github.com/facebook/react-native/blob/master/.eslintrc
