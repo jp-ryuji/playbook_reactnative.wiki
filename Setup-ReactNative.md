@@ -68,5 +68,7 @@
    cd <react_native_dir>
    Have an Android emulator running (quickest way to get started), or a device connected
    react-native run-android
+
+   Or you can use Genymotion.
   ```
 ***
