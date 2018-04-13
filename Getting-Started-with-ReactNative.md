@@ -1,3 +1,7 @@
+### Getting Started
+
+- Read through [The Basics](https://facebook.github.io/react-native/docs/getting-started.html) part.
+
 ### Tutorial
 - [Basic Course on Udemy](https://www.udemy.com/the-complete-react-native-and-redux-course/learn/v4/overview)
   > 16h in total. Speed up 1.5x or 2.0x if you can.
