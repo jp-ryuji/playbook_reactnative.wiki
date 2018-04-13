@@ -14,7 +14,7 @@
       - state, setState
         - state is for components internal record keeping
         - Only class components can access the state
-      - State Life Cycle (e.g. `componentWillMount()`)
+      - State Life Cycle (e.g. `componentDidMount`, `componentWillUnmount`, `componentWillMount`)
       - Functional Component, Class Component
       - key (with map)
       - Flexbox
