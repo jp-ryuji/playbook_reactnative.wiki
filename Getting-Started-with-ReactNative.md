@@ -49,6 +49,7 @@
       - fetch data (using indeed API)
       - navigation with [React Navigation](https://reactnavigation.org/)
         - [Alternatives](https://reactnavigation.org/docs/alternatives.html)
+        - StackNavigator
 
 - pluralsight
 
