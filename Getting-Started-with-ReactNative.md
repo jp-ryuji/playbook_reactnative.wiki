@@ -72,6 +72,8 @@ https://facebook.github.io/react-native/docs/getting-started.html
 - [Awesome React Native](http://www.awesome-react-native.com/)
 - [npm](https://www.npmjs.com/search?q=react-native&page=1&ranking=optimal)
 
+### Prettier
+
 ### ESlint
 https://github.com/facebook/react-native/blob/master/.eslintrc
 - [ESLint + Sublime Text 3](https://www.udemy.com/the-complete-react-native-and-redux-course/learn/v4/t/lecture/5744876?start=15)
