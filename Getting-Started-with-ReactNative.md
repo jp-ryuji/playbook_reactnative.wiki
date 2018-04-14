@@ -5,6 +5,7 @@
 ### Tutorial
 - [React Native Express](http://www.reactnativeexpress.com/)
   >  Exercises are included.
+- [Authentication sample code](https://medium.com/the-react-native-log/building-an-authentication-flow-with-react-navigation-fb5de2203b5c)
 - [Basic Course on Udemy](https://www.udemy.com/the-complete-react-native-and-redux-course/learn/v4/overview)
   > 16h in total. Speed up 1.5x or 2.0x if you can.
   - [Sample Code](https://github.com/StephenGrider/ReactNativeReduxCasts)
