@@ -70,6 +70,14 @@ https://facebook.github.io/react-native/docs/getting-started.html
   - [React Native components gallery](http://necolas.github.io/react-native-web/storybook/?selectedKind=Components&selectedStory=CheckBox&full=0&addons=0&stories=1&panelRight=0)
   - [Storybook Examples](https://storybook.js.org/examples/)
 
+## UIKit
+
+- [React Native Elements](https://github.com/react-native-training/react-native-elements)
+- [NativeBase](https://github.com/GeekyAnts/NativeBase)
+- [React Native Material Design](https://github.com/react-native-material-design/react-native-material-design)
+
+> See: https://www.quora.com/What-is-the-best-UI-Kit-for-react-native
+
 ### Libraries
 
 - [Awesome React Native](http://www.awesome-react-native.com/)
