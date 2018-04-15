@@ -96,9 +96,6 @@ https://github.com/facebook/react-native/blob/master/.eslintrc
 ### Redux
 - [Combine Reducers](https://github.com/reactjs/redux/blob/master/docs/api/combineReducers.md)
 
-### UI
-- Material-UI
-
 ### Debug
 ```
 Cmd - D
