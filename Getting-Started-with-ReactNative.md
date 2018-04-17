@@ -102,3 +102,6 @@ Cmd - D
 or
 debugger;
 ```
+
+### Style guides
+- https://www.nearform.com/blog/react-living-style-guides/
