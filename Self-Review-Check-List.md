@@ -8,5 +8,5 @@ The goal of this is to help developers write **readable, maintainable and perfor
 
 ### Data Management
   - [ ] Chose the best one for the app? ([see more](http://www.reactnativeexpress.com/data))
-  - [ ] Store necessary data on the local instead of fetching the data from the server?
+  - [ ] Store necessary data on the local instead of fetching the data from the server? ([see more](http://www.reactnativeexpress.com/persistence))
 
