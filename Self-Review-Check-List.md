@@ -5,3 +5,7 @@ The goal of this is to help developers write **readable, maintainable and perfor
 
 ### Performance
   - [ ] Use Lists instead of ScrollView for many (> 30) items? ([see more](http://www.reactnativeexpress.com/lists))
+
+### Data Management
+  - [ ] Chose the best one for the app? ([see more](http://www.reactnativeexpress.com/data))
+
