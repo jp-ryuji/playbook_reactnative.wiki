@@ -1,6 +1,6 @@
 https://github.com/getify/You-Dont-Know-JS
 
-- async/await
+- async/await (wrapper of Promise)
 - Promise
   - resolve, reject
 - axios
