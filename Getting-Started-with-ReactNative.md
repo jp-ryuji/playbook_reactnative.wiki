@@ -97,6 +97,7 @@ https://github.com/facebook/react-native/blob/master/.eslintrc
 - [Combine Reducers](https://github.com/reactjs/redux/blob/master/docs/api/combineReducers.md)
 
 ### Debug
+- [Official Site](https://facebook.github.io/react-native/docs/debugging.html)
 ```
 Cmd - D
 or
