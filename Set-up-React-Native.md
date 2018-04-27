@@ -14,7 +14,7 @@
   $ npm install -g react-native-cli
   ```
 
-### Create a ReactNative app
+### Create a React Native app
   ```
   $ app_name='<your_app_name>'
 
