@@ -8,6 +8,8 @@
 - [Navigation on authentication sample code](https://medium.com/the-react-native-log/building-an-authentication-flow-with-react-navigation-fb5de2203b5c) with [React Navigation](https://reactnavigation.org)
   - [Sample code](https://github.com/jp-ryuji/react-navigation-auth-flow/tree/work), forked from [here](https://github.com/spencercarli/react-navigation-auth-flow)
 - [Basic Course on Udemy](https://www.udemy.com/the-complete-react-native-and-redux-course/learn/v4/overview)
+  > I do recommend learning by video. It's more efficient than reading a book personally, especially for something that requires lots of views.
+  > 
   > 16h in total. Speed up 1.5x or 2.0x if you can.
   - [Sample Code](https://github.com/StephenGrider/ReactNativeReduxCasts)
   - [Troubleshooting](https://rallycoding.com/blog/troubleshooting-react-native-startup/)
