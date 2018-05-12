@@ -21,7 +21,7 @@
         - state is for components internal record keeping
         - Only class components can access the state
       - State Life Cycle (e.g. `componentDidMount`, `componentWillUnmount`, `componentWillMount`)
-      - Functional Component, Class Component
+      - Functional Component, Class Component (They should return one component)
         - Function Component
           ```js
           function HelloWorld(props) {
