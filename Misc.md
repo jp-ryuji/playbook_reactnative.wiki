@@ -10,4 +10,5 @@
   - `eslint-plugin-*`
   - `--print-config`
   - `node_modules/eslint/conf/environments.js`
+  - [Editor integration](https://eslint.org/docs/user-guide/integrations#editors)
 - [Scriptular](http://scriptular.com/) A javascript regular expression editor
