@@ -20,6 +20,7 @@
       - state, setState
         - state is for components internal record keeping
         - Only class components can access the state
+        - Every time a component changes its state, React re-renders it.
       - State Life Cycle (e.g. `componentDidMount`, `componentWillUnmount`, `componentWillMount`)
       - Functional Component, Class Component (They should return one component)
         - Function Component
