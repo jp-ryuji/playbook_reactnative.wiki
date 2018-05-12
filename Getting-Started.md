@@ -27,6 +27,12 @@
           function HelloWorld(props) {
             return <div>Hello ${props.name}</div>
           end
+
+          const HelloWorld = props => {
+            return (
+              <div>Hello ${props.name}</div>
+            );
+          }
           ```
         - Class Component
           ```js
