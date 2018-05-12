@@ -1,1 +1,2 @@
 - [inferno](https://github.com/infernojs/inferno) An extremely fast, React-like JavaScript library for building modern user interfaces
+- [preact](https://github.com/developit/preact) Fast 3kB React alternative with the same modern API. Components & Virtual DOM. 
