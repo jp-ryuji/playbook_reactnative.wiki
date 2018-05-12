@@ -6,4 +6,6 @@
   - [Recommended configuration](https://github.com/eslint/eslint/blob/master/conf/eslint-recommended.js)
   - [Rules](https://eslint.org/docs/rules/)
   - .eslintignore
+  - `eslint-config-*`
+  - `eslint-plugin-*`
 - [Scriptular](http://scriptular.com/) A javascript regular expression editor
