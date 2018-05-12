@@ -2,4 +2,6 @@
 - [preact](https://github.com/developit/preact) Fast 3kB React alternative with the same modern API. Components & Virtual DOM. 
 - [enzyme](https://github.com/airbnb/enzyme) JavaScript Testing utilities for React
 - [html to jsx](https://magic.reactjs.net/htmltojsx.htm)
-- [ESLint recommended configuration](https://github.com/eslint/eslint/blob/master/conf/eslint-recommended.js)
+- ESLint
+  - [Recommended configuration](https://github.com/eslint/eslint/blob/master/conf/eslint-recommended.js)
+  - [Rules](https://eslint.org/docs/rules/)
