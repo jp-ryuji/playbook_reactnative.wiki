@@ -33,7 +33,7 @@
             return (
               <div>Hello ${props.name}</div>
             );
-          }
+          };
           ```
         - Class Component
           ```js
