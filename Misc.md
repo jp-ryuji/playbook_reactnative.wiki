@@ -1,3 +1,4 @@
 - [inferno](https://github.com/infernojs/inferno) An extremely fast, React-like JavaScript library for building modern user interfaces
 - [preact](https://github.com/developit/preact) Fast 3kB React alternative with the same modern API. Components & Virtual DOM. 
-- [enzyme](https://github.com/airbnb/enzyme)
+- [enzyme](https://github.com/airbnb/enzyme) JavaScript Testing utilities for React
+- [html to jsx](https://magic.reactjs.net/htmltojsx.htm)
