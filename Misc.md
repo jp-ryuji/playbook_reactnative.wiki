@@ -8,4 +8,5 @@
   - .eslintignore
   - `eslint-config-*`
   - `eslint-plugin-*`
+  - `--print-config`
 - [Scriptular](http://scriptular.com/) A javascript regular expression editor
