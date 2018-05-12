@@ -12,3 +12,4 @@
   - `node_modules/eslint/conf/environments.js`
   - [Editor integration](https://eslint.org/docs/user-guide/integrations#editors)
 - [Scriptular](http://scriptular.com/) A javascript regular expression editor
+- [jsComlete](https://jscomplete.com/repl/) REPL on the browser
