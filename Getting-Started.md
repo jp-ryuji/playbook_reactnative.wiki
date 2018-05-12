@@ -22,6 +22,20 @@
         - Only class components can access the state
       - State Life Cycle (e.g. `componentDidMount`, `componentWillUnmount`, `componentWillMount`)
       - Functional Component, Class Component
+        - Function Component
+          ```js
+          function HelloWorld(props) {
+            return <div>Hello ${props.name}</div>
+          end
+          ```
+        - Class Component
+          ```js
+          class HelloWorld extends React.Component {
+            render() {
+              return <div>Hello ${props.name}</div>
+            }
+          }
+          ```
       - key (with map)
       - Flexbox
         - `flex: 1`
