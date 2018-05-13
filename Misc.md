@@ -26,7 +26,7 @@
    onClick={() => props.selectNumber(number)}
 
    // better
-   handleClick = number => { props.selectNumber(number) };
+   handleClick = number => props.selectNumber(number);
    onClick={this.handleClick(number)}
    ```
 - Initializing state
