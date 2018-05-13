@@ -29,3 +29,14 @@
    handleClick = number => { props.selectNumber(number) };
    onClick={this.handleClick(number)}
    ```
+- Initializing state
+  ```js
+  // ok (with a constructor), not not recommended
+  constructor(props) {
+    super(props);
+    this.state = {};
+  }
+
+  // better (with a property initializer)
+  state = {};
+  ```
