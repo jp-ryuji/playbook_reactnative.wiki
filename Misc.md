@@ -14,6 +14,10 @@
 - [Scriptular](http://scriptular.com/) A javascript regular expression editor
 - [jsComlete](https://jscomplete.com/repl/) REPL on the browser
 - [React Developer Tools](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=ja)
+- Type checking
+  - [PropTypes](https://reactjs.org/docs/typechecking-with-proptypes.html)
+  - Flow
+  - TypeScript
 
 ---
 
