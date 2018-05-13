@@ -49,3 +49,4 @@
 ### React.js
 - [custom-react-scripts](https://www.npmjs.com/package/custom-react-scripts)
 - Progressive Web App
+  - Service Worker
