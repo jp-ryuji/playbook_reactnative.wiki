@@ -50,3 +50,4 @@
 - [custom-react-scripts](https://www.npmjs.com/package/custom-react-scripts)
 - Progressive Web App
   - Service Worker
+- [react-slingshot](https://github.com/coryhouse/react-slingshot) React + Redux starter kit / boilerplate with Babel, hot reloading, testing, linting and a working example app built in
