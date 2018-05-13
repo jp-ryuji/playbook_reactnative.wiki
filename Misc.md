@@ -13,3 +13,18 @@
   - [Editor integration](https://eslint.org/docs/user-guide/integrations#editors)
 - [Scriptular](http://scriptular.com/) A javascript regular expression editor
 - [jsComlete](https://jscomplete.com/repl/) REPL on the browser
+
+---
+
+- The `onClick` handler needs a function reference, not a function call.
+  ```js
+   // wrong
+   onClick={props.selectNumber(number)}
+
+   // correct, but it creates a new function every time it's called.
+   onClick={() => props.selectNumber(number)}
+
+   // better
+   handleClick = number => { props.selectNumber(number) };
+   onClick={this.handleClick(number)}
+   ```
