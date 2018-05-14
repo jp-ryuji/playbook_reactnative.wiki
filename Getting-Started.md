@@ -24,6 +24,7 @@
         - Every time a component changes its state, React re-renders it (asynchronously).
       - State Life Cycle (e.g. `componentDidMount`, `componentWillUnmount`, `componentWillMount`)
       - Functional Component, Class Component (They should return one component)
+        > Use a class component when `State`, `Refs`, `Lifecycle methods` and `Child functions (for performance)` are needed. Use a function component everywhere else.
         - Function Component
           ```js
           function HelloWorld(props) {
