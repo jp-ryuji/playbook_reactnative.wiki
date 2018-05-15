@@ -29,6 +29,18 @@
    // correct, but it creates a new function every time it's called.
    onClick={() => props.selectNumber(number)}
 
+   // correct, but it creates a new function every time it's called.
+   onClick={props.selectNumber(number).bind(this}
+
+   // better
+   constructor(props) {
+     super(props);
+
+     this.onTitleChange = this.selectNumber.bind(this);
+   }
+     :
+   onClick={props.selectNumber(number)}
+
    // better
    handleClick = number => props.selectNumber(number);
    onClick={this.handleClick(number)}
