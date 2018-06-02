@@ -47,7 +47,7 @@
    ```
 - Initializing state
   ```js
-  // ok (with a constructor), not not recommended
+  // ok (with a constructor), but not recommended
   constructor(props) {
     super(props);
     this.state = {};
