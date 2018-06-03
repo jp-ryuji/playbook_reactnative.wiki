@@ -25,6 +25,7 @@
   - Views create actions that get send directly to the API and the API will, in turn, create actions that notify the stores about data changes.
 - [relay](https://github.com/facebook/relay) GraphQL client
   - [HOW TO GRAPHQL](https://www.howtographql.com)
+  - Relay Modern
 - [Applo GraphQL](https://www.apollographql.com/) A community building flexible open source tools for GraphQL.
 
 ---
