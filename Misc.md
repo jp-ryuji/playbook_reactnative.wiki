@@ -18,6 +18,7 @@
   - [PropTypes](https://reactjs.org/docs/typechecking-with-proptypes.html)
   - Flow
   - TypeScript
+- [npmtrends](http://www.npmtrends.com/)
 
 ---
 
