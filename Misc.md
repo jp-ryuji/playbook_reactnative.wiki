@@ -32,6 +32,9 @@
     - Relay Modern
   - [Applo GraphQL](https://www.apollographql.com/) A community building flexible open source tools for GraphQL.
   - [GraphCool](https://www.graph.cool/)
+  - with Ruby
+    - [graphql-rubyの話](https://qiita.com/193/items/bf9842af0e1df8fb7226)
+    - [GraphQL Ruby](http://graphql-ruby.org/)
 - [Falcor](https://github.com/Netflix/falcor) A JavaScript library for efficient data fetching
 
 ---
