@@ -20,7 +20,7 @@
   - TypeScript
 - [npmtrends](http://www.npmtrends.com/)
 - Flux
-  - Action →
+  - Action → Dispatcher → Store → View
 
 ---
 
