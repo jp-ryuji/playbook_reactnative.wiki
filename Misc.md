@@ -21,6 +21,7 @@
 - [npmtrends](http://www.npmtrends.com/)
 - Flux
   - Action → Dispatcher → Store → View
+  - With Flux, instead of allowing the models to read and write from each other and allowing the views to read and write to all the models, it maintains a one-way flow of data.
 
 ---
 
