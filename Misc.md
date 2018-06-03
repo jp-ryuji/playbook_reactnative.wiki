@@ -19,9 +19,10 @@
   - Flow
   - TypeScript
 - [npmtrends](http://www.npmtrends.com/)
-- Flux
-  - Action → Dispatcher → Store → View
+- [Flux](https://github.com/facebook/flux) ([simple image](https://i.stack.imgur.com/hZQF2.png))
+  - Action → Dispatcher → Store (model) → View → (Action ←→ API/Data)  
   - With Flux, instead of allowing the models to read and write from each other and allowing the views to read and write to all the models, it maintains a one-way flow of data.
+  - Views create actions that get send directly to the API and the API will, in turn, create actions that notify the stores about data changes.
 
 ---
 
