@@ -23,7 +23,8 @@
   - Action → Dispatcher → Store (model) → View → (Action ←→ API/Data)  
   - With Flux, instead of allowing the models to read and write from each other and allowing the views to read and write to all the models, it maintains a one-way flow of data.
   - Views create actions that get send directly to the API and the API will, in turn, create actions that notify the stores about data changes.
-- [relay](https://github.com/facebook/relay)
+- [relay](https://github.com/facebook/relay) GraphQL client
+  - [learnrelay](https://www.learnrelay.org/)
 
 ---
 
