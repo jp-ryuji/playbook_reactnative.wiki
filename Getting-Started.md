@@ -100,7 +100,7 @@ https://facebook.github.io/react-native/docs/getting-started.html
 - [React Native Elements](https://github.com/react-native-training/react-native-elements)
 - [NativeBase](https://github.com/GeekyAnts/NativeBase)
 - [React Native Material Design](https://github.com/react-native-material-design/react-native-material-design)
-- [React Native Material Kit](https://www.quora.com/What-is-the-best-UI-Kit-for-react-native)
+- [React Native Material Kit](https://github.com/xinthink/react-native-material-kit)
 
 > See: https://www.quora.com/What-is-the-best-UI-Kit-for-react-native
 
