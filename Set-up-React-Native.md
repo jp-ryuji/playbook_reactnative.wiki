@@ -74,6 +74,8 @@
 ***
 
 ### Create a React Native app with EXPO
+  > You can use your own device to check an app.
+  >
   > Use `Expo XDE` or the following command
   ```
   $ app_name='<your_app_name>'
