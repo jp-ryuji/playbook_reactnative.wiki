@@ -74,8 +74,10 @@
 ***
 
 ### Create a React Native app with EXPO
+  > Use `Expo XDE` or the following command
   ```
   $ app_name='<your_app_name>'
 
-  $ 
+  $ create-react-native-app $app_name
   ```
+  > eject する場合は `$ npm run eject` （元には戻せないので要注意）
