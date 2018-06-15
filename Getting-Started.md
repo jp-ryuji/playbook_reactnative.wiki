@@ -88,7 +88,7 @@ https://facebook.github.io/react-native/docs/getting-started.html
 > You should check out `Components`.
 
 ### Useful tools
-- [Exponent](https://expo.io/)
+- [Expo](https://expo.io/)
 - [Genymotion](https://www.genymotion.com/) (Android app emulator (Free for personal use))
 - [Storybook](https://github.com/storybooks/storybook)
   - [Storybook for React Native](https://github.com/storybooks/storybook/tree/master/app/react-native)
