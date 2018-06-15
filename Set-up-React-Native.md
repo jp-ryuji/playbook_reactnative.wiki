@@ -72,3 +72,10 @@
    Or you can use Genymotion.
   ```
 ***
+
+### Create a React Native app with EXPO
+  ```
+  $ app_name='<your_app_name>'
+
+  $ 
+  ```
