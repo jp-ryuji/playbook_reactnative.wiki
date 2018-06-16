@@ -92,7 +92,7 @@ https://facebook.github.io/react-native/docs/getting-started.html
   > There's also Expo client.
 - [Genymotion](https://www.genymotion.com/) (Android app emulator (Free for personal use))
   - Setting up Genymotion with Expo: https://docs.expo.io/versions/latest/workflow/genymotion
-  - Make sure that you create a proper Android version of a virtual device, such as 5.0 or higher as of June in 2018.
+  - Make sure creating a proper Android version of a virtual device, such as 5.0 or higher, as of June in 2018.
 - [Storybook](https://github.com/storybooks/storybook)
   - [Storybook for React Native](https://github.com/storybooks/storybook/tree/master/app/react-native)
   - [React Native components gallery](http://necolas.github.io/react-native-web/storybook/?selectedKind=Components&selectedStory=CheckBox&full=0&addons=0&stories=1&panelRight=0)
