@@ -40,7 +40,7 @@
 
 ---
 
-- The `onClick` handler needs a function reference, not a function call.
+- The `onClick` handler needs a function reference (without ()), not a function call (with ()).
   ```js
    // wrong
    onClick={props.selectNumber(number)}
