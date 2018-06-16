@@ -1,3 +1,5 @@
+> There're big differences between v1 and v2. The following examples are based on v1. You might want to use v2 instead.
+
 - [Stack Navigator](https://github.com/jp-ryuji/react_navigation_sample/tree/stack_navigator)
 - [Tab Navigation](https://github.com/jp-ryuji/react_navigation_sample/tree/tab_navigation)
 - [Drawer Navigator](https://github.com/jp-ryuji/react_native_drawer_navigator_sample)
