@@ -2,7 +2,7 @@
 - [AsyncStorage](https://facebook.github.io/react-native/docs/asyncstorage.html)
 - [react-native-config](https://github.com/luggit/react-native-config) Bring some 12 factor love to your mobile apps!
   - [Managing Configuration in React Native](https://medium.com/differential/managing-configuration-in-react-native-cd2dfb5e6f7b)
-- [react-native-dotenv](https://www.npmjs.com/package/react-native-dotenv)
+- [react-native-dotenv](https://stackoverflow.com/questions/33117227/setting-environment-variable-in-react-native)
 
 ### React.js
 - [custom-react-scripts](https://www.npmjs.com/package/custom-react-scripts)
