@@ -69,7 +69,7 @@
       - [React Native Elements](https://github.com/react-native-training/react-native-elements)
     - jobs
       - tutorial (loading screen)
-      - [facebook authentication (with Expo)](https://docs.expo.io/versions/v28.0.0/sdk/facebook) and Redux
+      - [facebook authentication (with Expo)](https://docs.expo.io/versions/v28.0.0/sdk/facebook) with Redux
       - map
       - push notification
       - make/clear list (To make list, users like/dislike (swipe) a job)
