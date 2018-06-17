@@ -1,3 +1,21 @@
+### React Native
+- [AsyncStorage](https://facebook.github.io/react-native/docs/asyncstorage.html)
+- [react-native-config](https://github.com/luggit/react-native-config) Bring some 12 factor love to your mobile apps!
+
+### React.js
+- [custom-react-scripts](https://www.npmjs.com/package/custom-react-scripts)
+- Progressive Web App
+  - Service Worker
+- [react-slingshot](https://github.com/coryhouse/react-slingshot) React + Redux starter kit / boilerplate with Babel, hot reloading, testing, linting and a working example app built in
+- Async in Redux
+  - redux-thunk
+  - redux-saga
+- [react-boilerplate](https://github.com/react-boilerplate/react-boilerplate)
+
+### npm
+- [peer-dependencies](https://nodejs.org/en/blog/npm/peer-dependencies/)
+
+### Misc
 - [inferno](https://github.com/infernojs/inferno) An extremely fast, React-like JavaScript library for building modern user interfaces
 - [preact](https://github.com/developit/preact) Fast 3kB React alternative with the same modern API. Components & Virtual DOM. 
 - [enzyme](https://github.com/airbnb/enzyme) JavaScript Testing utilities for React
@@ -37,58 +55,3 @@
     - [graphql-rubyの話](https://qiita.com/193/items/bf9842af0e1df8fb7226)
     - [GraphQL Ruby](http://graphql-ruby.org/)
 - [Falcor](https://github.com/Netflix/falcor) A JavaScript library for efficient data fetching
-- [AsyncStorage](https://facebook.github.io/react-native/docs/asyncstorage.html)
-- [react-native-config](https://github.com/luggit/react-native-config) Bring some 12 factor love to your mobile apps!
-
----
-
-- The `onClick` handler needs a function reference (without ()), not a function call (with ()).
-  ```js
-   // wrong
-   onClick={props.selectNumber(number)}
-
-   // correct, but it creates a new function every time it's called.
-   onClick={() => props.selectNumber(number)}
-
-   // correct, but it creates a new function every time it's called.
-   onClick={props.selectNumber(number).bind(this}
-
-   // better
-   constructor(props) {
-     super(props);
-
-     this.onTitleChange = this.selectNumber.bind(this);
-   }
-     :
-   onClick={props.selectNumber(number)}
-
-   // better
-   handleClick = number => props.selectNumber(number);
-   onClick={this.handleClick(number)}
-   ```
-- Initializing state
-  ```js
-  // ok (with a constructor), but not recommended
-  constructor(props) {
-    super(props);
-    this.state = {};
-  }
-
-  // better (with a property initializer)
-  state = {};
-  ```
-
----
-### React.js
-- [custom-react-scripts](https://www.npmjs.com/package/custom-react-scripts)
-- Progressive Web App
-  - Service Worker
-- [react-slingshot](https://github.com/coryhouse/react-slingshot) React + Redux starter kit / boilerplate with Babel, hot reloading, testing, linting and a working example app built in
-- Async in Redux
-  - redux-thunk
-  - redux-saga
-- [react-boilerplate](https://github.com/react-boilerplate/react-boilerplate)
-
----
-### npm
-- [peer-dependencies](https://nodejs.org/en/blog/npm/peer-dependencies/)
