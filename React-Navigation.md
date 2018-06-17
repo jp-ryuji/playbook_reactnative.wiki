@@ -14,8 +14,5 @@
 
 ---
 
-### Some options including react navigation
-- [react-navigation](https://github.com/react-navigation/react-navigation)
-- [react-native-navigation](https://github.com/wix/react-native-navigation)
-- [react-native-router-flux](https://github.com/aksonov/react-native-router-flux)
-- [native-navigation](https://github.com/airbnb/native-navigation)
+### References
+- [alternatives](https://reactnavigation.org/docs/en/alternatives.html)
