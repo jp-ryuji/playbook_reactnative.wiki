@@ -77,6 +77,7 @@
       - make/clear list (To make list, users like/dislike (swipe) a job)
       - fetch data (using indeed API)
       - navigation with [React Navigation](https://reactnavigation.org/)
+        - Use v2 instead of v1 (v1 is used in the course)
         - [Alternatives](https://reactnavigation.org/docs/alternatives.html)
         - StackNavigator
 
