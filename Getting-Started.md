@@ -57,6 +57,7 @@
       - CRUD
       - Send Text using [React Native Communications](https://github.com/anarchicknight/react-native-communications)
       - Navigation using [React Native Router](https://github.com/aksonov/react-native-router-flux)
+        > Use [React Navigation](https://github.com/react-navigation/react-navigation) instead for a new project
       - Modal（Overlay） with confirmation
 
 - [Advanced Course on Udemy](https://www.udemy.com/react-native-advanced/learn/v4/t/lecture/6837078?start=0)
