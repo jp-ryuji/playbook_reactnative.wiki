@@ -37,6 +37,7 @@
     - [graphql-rubyの話](https://qiita.com/193/items/bf9842af0e1df8fb7226)
     - [GraphQL Ruby](http://graphql-ruby.org/)
 - [Falcor](https://github.com/Netflix/falcor) A JavaScript library for efficient data fetching
+- [AsyncStorage](https://facebook.github.io/react-native/docs/asyncstorage.html)
 
 ---
 
