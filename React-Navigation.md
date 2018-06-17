@@ -14,5 +14,5 @@
 
 ---
 
-### References
+### Misc
 - [alternatives](https://reactnavigation.org/docs/en/alternatives.html)
