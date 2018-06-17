@@ -1,4 +1,4 @@
-### Property initializer and Event handler
+### Property initializer (instance level property) and Event handler
 ```js
 // https://app.pluralsight.com/player?course=react-js-getting-started&author=samer-buna&name=react-js-getting-started-m1&clip=1
 class Button extends React.Component {
