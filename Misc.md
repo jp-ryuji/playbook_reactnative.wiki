@@ -1,6 +1,7 @@
 ### React Native
 - [AsyncStorage](https://facebook.github.io/react-native/docs/asyncstorage.html)
 - [react-native-config](https://github.com/luggit/react-native-config) Bring some 12 factor love to your mobile apps!
+  - [Managing Configuration in React Native](https://medium.com/differential/managing-configuration-in-react-native-cd2dfb5e6f7b)
 
 ### React.js
 - [custom-react-scripts](https://www.npmjs.com/package/custom-react-scripts)
