@@ -93,6 +93,7 @@ https://facebook.github.io/react-native/docs/getting-started.html
 
 ### Useful tools
 - [Expo](https://expo.io/)
+  - Expo provides some common features, such as [facebook authentication](https://docs.expo.io/versions/latest/sdk/facebook) and [map](https://docs.expo.io/versions/latest/sdk/map-view), with small amount of code.
   - [Docs](https://docs.expo.io/versions/v28.0.0/)
   - There's also Expo client.
 - [Genymotion](https://www.genymotion.com/) (Android app emulator (Free for personal use))
