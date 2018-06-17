@@ -86,3 +86,7 @@
   - redux-thunk
   - redux-saga
 - [react-boilerplate](https://github.com/react-boilerplate/react-boilerplate)
+
+---
+### npm
+- [peer-dependencies](https://nodejs.org/en/blog/npm/peer-dependencies/)
