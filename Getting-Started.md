@@ -124,6 +124,8 @@ https://github.com/facebook/react-native/blob/master/.eslintrc
 ### Flexbox
 
 ### Redux
+> Redux is for having a single store of data that the app can share throughout it.
+>
 > Redux is most useful for larger complex apps.
 - [Combine Reducers](https://github.com/reactjs/redux/blob/master/docs/api/combineReducers.md)
 
