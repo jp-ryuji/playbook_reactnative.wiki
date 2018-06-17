@@ -64,6 +64,33 @@ ReactDOM.render(<Button />, mountNode);
    handleClick = number => props.selectNumber(number);
    onClick={this.handleClick(number)}
    ```
+   ```js
+   // Although region is given to the function, it's not passed. It seems it's fine with props. 
+   // https://github.com/StephenGrider/AdvancedReactNative/blob/master/jobs/screens/MapScreen.js
+   state = {
+     mapLoaded: false,
+     region: {
+       longitude: -122,
+       latitude: 37,
+       longitudeDelta: 0.04,
+       latitudeDelta: 0.09
+     }
+   };
+
+   onRegionChangeComplete = (region) => { // region is given
+    this.setState({ region });
+   }
+    
+   return (
+     <View style={{ flex: 1 }}>
+       <MapView
+         region={this.state.region}
+         style={{ flex: 1 }}
+         onRegionChangeComplete={this.onRegionChangeComplete} // region is not passed
+       />
+     </View>
+   );
+   ```
 
 ### Initializing state
   ```js
