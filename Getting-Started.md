@@ -132,6 +132,7 @@ https://github.com/facebook/react-native/blob/master/.eslintrc
 > Redux is for having a single store of data that the app can share throughout it.
 >
 > Redux is most useful for larger complex apps.
+- [Explanation](https://qiita.com/clocker/items/331f20c02cc0d01be062)
 - [Combine Reducers](https://github.com/reactjs/redux/blob/master/docs/api/combineReducers.md)
 
 ### Debug
