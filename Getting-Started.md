@@ -129,7 +129,7 @@ https://github.com/facebook/react-native/blob/master/.eslintrc
 ### Flexbox
 
 ### Redux
-> Redux is for having a single store of data that the app can share throughout it.
+> Redux is for having a single store of data that the app can share throughout it. (In other words, Redux manages the `state`.)
 >
 > Redux is most useful for larger complex apps.
 - [Explanation](https://qiita.com/clocker/items/331f20c02cc0d01be062)
