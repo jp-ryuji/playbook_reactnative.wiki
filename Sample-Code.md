@@ -103,3 +103,6 @@ ReactDOM.render(<Button />, mountNode);
   // better (with a property initializer)
   state = {};
   ```
+
+### Links
+- [Error message](https://github.com/jp-ryuji/ReactNativeReduxCasts_Auth/commit/beef51698b9b84e59db00c6792c2566c58fb1e66)
