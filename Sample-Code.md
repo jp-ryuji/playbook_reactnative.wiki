@@ -107,6 +107,8 @@ ReactDOM.render(<Button />, mountNode);
 ### Redux
 You can test the following code [here](https://stephengrider.github.io/JSPlaygrounds/) ([video](https://www.udemy.com/the-complete-react-native-and-redux-course/learn/v4/t/lecture/5744882)).
 > reducer should be immutable.
+>
+> reducer has the application's state.
 ```js
 const reducer = (state = [], action) => {
   switch (action.type) {
