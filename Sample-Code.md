@@ -112,7 +112,7 @@ You can test the following code [here](https://stephengrider.github.io/JSPlaygro
 >
 > `state` (the first argument) is what the last time the reducer returned. 
 >
-> Whenever application state changes, a mapStateToProps function will rerun and pass in a new set of props or component which causes the component to render
+> Whenever application state changes, a mapStateToProps function will rerun and pass in a new set of props or component which causes the component to render. (In short, state change -> new props)
 ```js
 const reducer = (state = [], action) => {
   switch (action.type) {
