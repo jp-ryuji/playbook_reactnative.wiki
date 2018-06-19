@@ -109,6 +109,3 @@ ReactDOM.render(<Button />, mountNode);
 - [Login form with email and password](https://github.com/jp-ryuji/ReactNativeReduxCasts_Auth/commit/0943b6be60b6eacebcfa613624ebad41a2dc3c88)
 - [Spinner](https://github.com/jp-ryuji/ReactNativeReduxCasts_Auth/commit/ba476a704bbe3dafc70c08fd425d9907d2f6538a)
 
-#### 
-- [Expanding list](https://github.com/jp-ryuji/ReactNativeReduxCasts_TechStack/commits/master)
-https://www.udemy.com/the-complete-react-native-and-redux-course/learn/v4/t/lecture/5744184
