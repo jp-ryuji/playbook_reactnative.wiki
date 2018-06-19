@@ -8,6 +8,7 @@ The goal of this is to help developers write **readable, maintainable and perfor
 
 ### Performance
   - [ ] Use Lists instead of ScrollView for many (> 30) items? ([see more](http://www.reactnativeexpress.com/lists))
+    - Start with a `FlatList` or `SectionList`. If it doesn't match your need perfectly, switch to `ListView`.
   - [ ] Add `key` to a dynamically generated data? (In case of an object, using the object id is better? (Because it's totally identical.))
     ```js
     {Numbers.list.map((number, i) =>
