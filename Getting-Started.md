@@ -70,7 +70,7 @@
 - [Advanced Course on Udemy](https://www.udemy.com/react-native-advanced/learn/v4/t/lecture/6837078?start=0)
   - [Sample Code](https://github.com/StephenGrider/AdvancedReactNative)
   - Contents
-    - swipe
+    - swipe ([My Sample Code](https://github.com/jp-ryuji/AdvancedReactNative_Swipe))
     - one-time-password
       - Google Cloud Functions
     - firebase-auth
