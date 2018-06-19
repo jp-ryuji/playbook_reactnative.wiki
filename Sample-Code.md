@@ -104,6 +104,31 @@ ReactDOM.render(<Button />, mountNode);
   state = {};
   ```
 
+### Redux
+You can test the following code [here](https://stephengrider.github.io/JSPlaygrounds/).
+https://www.udemy.com/the-complete-react-native-and-redux-course/learn/v4/t/lecture/5744882
+```js
+const reducer = (state = [], action) => {
+  switch (action.type) {
+    case 'split_string':
+      return action.payload.split('');
+    default:
+      return state;
+  }
+};
+
+const store = Redux.createStore(reducer);
+store.getState();
+
+const action = {
+  type: 'split_string',
+  payload: 'asdf'
+};
+
+store.dispatch(action);
+store.getState();
+```
+
 ### Links
 - [Error message](https://github.com/jp-ryuji/ReactNativeReduxCasts_Auth/commit/beef51698b9b84e59db00c6792c2566c58fb1e66)
 - [Login form with email and password](https://github.com/jp-ryuji/ReactNativeReduxCasts_Auth/commit/0943b6be60b6eacebcfa613624ebad41a2dc3c88)
