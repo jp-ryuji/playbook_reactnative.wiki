@@ -109,6 +109,8 @@ You can test the following code [here](https://stephengrider.github.io/JSPlaygro
 > reducer should be immutable.
 >
 > reducer has the application's state.
+>
+> `state` (the first argument) is what the last time the reducer returned. 
 ```js
 const reducer = (state = [], action) => {
   switch (action.type) {
