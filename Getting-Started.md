@@ -55,6 +55,7 @@
       - [Redux Boilerplate](https://github.com/jp-ryuji/ReactNativeReduxCasts_TechStack/commit/1c721b08825020494d0a1e7f2d75c88f1fb6915e)
       - [connect](https://github.com/jp-ryuji/ReactNativeReduxCasts_TechStack/commit/d800fba56ea28a3ea54dd7e6c8fdeba8a96047d3)
       - [ListView / FlatList](https://github.com/jp-ryuji/ReactNativeReduxCasts_TechStack/commit/2d709d523d2957013ddeed8c8b809e953435298b)
+      - [Calling Action Creators](https://github.com/jp-ryuji/ReactNativeReduxCasts_TechStack/commit/3747e9c5c78dc1e53a16e4c8633ea1db97680570)
     - manager ([Official Sample Code](https://github.com/StephenGrider/ReactNativeReduxCasts/tree/master/manager) / [My Sample Code](https://github.com/jp-ryuji/ReactNativeReduxCasts_Manager))
       - Login using [Redux](https://redux.js.org/) and [Redux Thunk](https://github.com/gaearon/redux-thunk) (with Spinner and Error) 
       - Firebase as a DataStore
