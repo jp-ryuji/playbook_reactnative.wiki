@@ -74,6 +74,7 @@
   - [Sample Code](https://github.com/StephenGrider/AdvancedReactNative)
   - Contents
     - swipe ([My Sample Code](https://github.com/jp-ryuji/AdvancedReactNative_Swipe))
+      - React Native Elements
     - one-time-password
       - Google Cloud Functions
     - firebase-auth
