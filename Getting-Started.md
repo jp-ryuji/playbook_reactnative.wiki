@@ -51,6 +51,7 @@
     - auth ([Official Sample Code](https://github.com/StephenGrider/ReactNativeReduxCasts/tree/master/auth) / [My Sample Code](https://github.com/jp-ryuji/ReactNativeReduxCasts_Auth))
       - Firebase
     - tech_stach ([Official Sample Code](https://github.com/StephenGrider/ReactNativeReduxCasts/tree/master/tech_stach) / [My Sample Code](https://github.com/jp-ryuji/ReactNativeReduxCasts_TechStack))
+      - [Expanding list](https://github.com/jp-ryuji/ReactNativeReduxCasts_TechStack/commits/master) / [course](https://www.udemy.com/the-complete-react-native-and-redux-course/learn/v4/t/lecture/5744184)
     - manager ([Official Sample Code](https://github.com/StephenGrider/ReactNativeReduxCasts/tree/master/manager) / [My Sample Code](https://github.com/jp-ryuji/ReactNativeReduxCasts_Manager))
       - Login using [Redux](https://redux.js.org/) and [Redux Thunk](https://github.com/gaearon/redux-thunk) (with Spinner and Error) 
       - Firebase as a DataStore
