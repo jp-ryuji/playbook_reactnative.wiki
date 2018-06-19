@@ -105,13 +105,15 @@ ReactDOM.render(<Button />, mountNode);
   ```
 
 ### Redux
-You can test the following code [here](https://stephengrider.github.io/JSPlaygrounds/).
-https://www.udemy.com/the-complete-react-native-and-redux-course/learn/v4/t/lecture/5744882
+You can test the following code [here](https://stephengrider.github.io/JSPlaygrounds/) ([video](https://www.udemy.com/the-complete-react-native-and-redux-course/learn/v4/t/lecture/5744882)).
+> reducer should be immutable.
 ```js
 const reducer = (state = [], action) => {
   switch (action.type) {
     case 'split_string':
       return action.payload.split('');
+    case 'add_character':
+      return [...state, action.payload];
     default:
       return state;
   }
@@ -124,8 +126,14 @@ const action = {
   type: 'split_string',
   payload: 'asdf'
 };
-
 store.dispatch(action);
+store.getState();
+
+const action2 = {
+  type: 'add_character',
+  payload: 'a'
+};
+store.dispatch(action2);
 store.getState();
 ```
 
