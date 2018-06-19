@@ -7,8 +7,8 @@ The goal of this is to help developers write **readable, maintainable and perfor
   - [ ] Use `async/await` (ES7) instead of `Promise` (ES6)
 
 ### Performance
-  - [ ] Use Lists instead of ScrollView for many (> 30) items? ([see more](http://www.reactnativeexpress.com/lists))
-    - Start with a `FlatList` or `SectionList`. If it doesn't match your need perfectly, switch to `ListView`.
+  - [ ] Use `FlatList` or `SectionList` instead of ScrollView for many (> 30) items? ([see more](http://www.reactnativeexpress.com/lists))
+    > NOTE: [`ListView` is deprecated.](https://facebook.github.io/react-native/docs/listview.html)
   - [ ] Add `key` to a dynamically generated data? (In case of an object, using the object id is better? (Because it's totally identical.))
     ```js
     {Numbers.list.map((number, i) =>
