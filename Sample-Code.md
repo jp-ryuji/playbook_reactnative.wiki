@@ -139,6 +139,19 @@ store.dispatch(action2);
 store.getState();
 ```
 
+### JavaScript
+- Arrow function (The following two are equivalent.
+```js
+const mapStateToProps = state => {
+  return { libraries: state.libraries };
+};
+
+const mapStateToProps = state => ({
+  libraries: state.libraries
+});
+```
+
+
 ### Links
 - [Error message](https://github.com/jp-ryuji/ReactNativeReduxCasts_Auth/commit/beef51698b9b84e59db00c6792c2566c58fb1e66)
 - [Login form with email and password](https://github.com/jp-ryuji/ReactNativeReduxCasts_Auth/commit/0943b6be60b6eacebcfa613624ebad41a2dc3c88)
