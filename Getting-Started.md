@@ -35,6 +35,9 @@
             return (
               <div>Hello ${props.name}</div>
             );
+            
+            // The following is same as above.
+            // return <div>Hello ${props.name}</div>;
           };
           ```
         - Class Component
