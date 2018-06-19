@@ -68,6 +68,7 @@
       - Modal（Overlay） with confirmation
 
 - [Advanced Course on Udemy](https://www.udemy.com/react-native-advanced/learn/v4/t/lecture/6837078?start=0)
+  > [`Expo XDE`](https://expo.io/) is used in this course. But you might want to take a look at [`Expo Snack`](https://snack.expo.io/).
   - [Sample Code](https://github.com/StephenGrider/AdvancedReactNative)
   - Contents
     - swipe ([My Sample Code](https://github.com/jp-ryuji/AdvancedReactNative_Swipe))
