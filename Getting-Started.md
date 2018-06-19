@@ -69,6 +69,8 @@
 
 - [Advanced Course on Udemy](https://www.udemy.com/react-native-advanced/learn/v4/t/lecture/6837078?start=0)
   > [`Expo XDE`](https://expo.io/) is used in this course. But you might want to take a look at [`Expo Snack`](https://snack.expo.io/).
+  >
+  > With Expo, you can easily test your apps with real devices, which is recommended.
   - [Sample Code](https://github.com/StephenGrider/AdvancedReactNative)
   - Contents
     - swipe ([My Sample Code](https://github.com/jp-ryuji/AdvancedReactNative_Swipe))
@@ -104,6 +106,7 @@ https://facebook.github.io/react-native/docs/getting-started.html
   - Expo provides some common features, such as [facebook authentication](https://docs.expo.io/versions/latest/sdk/facebook) and [map](https://docs.expo.io/versions/latest/sdk/map-view), with small amount of code.
   - [Docs](https://docs.expo.io/versions/v28.0.0/)
   - There's also Expo client.
+- [Expo Snack](https://snack.expo.io/)
 - [Genymotion](https://www.genymotion.com/) (Android app emulator (Free for personal use))
   - Better to use a mobile device instead of Genymotion. It's handy though.
   - Setting up Genymotion with Expo: https://docs.expo.io/versions/latest/workflow/genymotion
