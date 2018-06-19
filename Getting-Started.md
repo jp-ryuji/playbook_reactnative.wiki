@@ -48,10 +48,9 @@
       - key (with map)
       - Flexbox
         - `flex: 1`
-    - auth ([Official Sample Code](https://github.com/StephenGrider/ReactNativeReduxCasts/tree/master/auth) / [My Sample Code](https://github.com/jp-ryuji/ReactNativeReduxCasts_Auth))
+    - auth ([Official Sample Code](https://github.com/StephenGrider/ReactNativeReduxCasts/tree/master/auth) / [My Sample Code](https://github.com/jp-ryuji/ReactNativeReduxCasts_Auth)) ☆ OK
       - Firebase
-    - tech_stack ([Official Sample Code](https://github.com/StephenGrider/ReactNativeReduxCasts/tree/master/tech_stach) / [My Sample Code](https://github.com/jp-ryuji/ReactNativeReduxCasts_TechStack)) ★ Super good example
-      - [Expanding list](https://github.com/jp-ryuji/ReactNativeReduxCasts_TechStack/commits/master) / [course](https://www.udemy.com/the-complete-react-native-and-redux-course/learn/v4/t/lecture/5744184)
+    - tech_stack ([Official Sample Code](https://github.com/StephenGrider/ReactNativeReduxCasts/tree/master/tech_stach) / [My Sample Code](https://github.com/jp-ryuji/ReactNativeReduxCasts_TechStack)) ★ Super good
       - [Redux Boilerplate](https://github.com/jp-ryuji/ReactNativeReduxCasts_TechStack/commit/1c721b08825020494d0a1e7f2d75c88f1fb6915e)
       - [connect](https://github.com/jp-ryuji/ReactNativeReduxCasts_TechStack/commit/d800fba56ea28a3ea54dd7e6c8fdeba8a96047d3)
       - [ListView / FlatList](https://github.com/jp-ryuji/ReactNativeReduxCasts_TechStack/commit/2d709d523d2957013ddeed8c8b809e953435298b)
