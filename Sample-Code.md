@@ -108,3 +108,7 @@ ReactDOM.render(<Button />, mountNode);
 - [Error message](https://github.com/jp-ryuji/ReactNativeReduxCasts_Auth/commit/beef51698b9b84e59db00c6792c2566c58fb1e66)
 - [Login form with email and password](https://github.com/jp-ryuji/ReactNativeReduxCasts_Auth/commit/0943b6be60b6eacebcfa613624ebad41a2dc3c88)
 - [Spinner](https://github.com/jp-ryuji/ReactNativeReduxCasts_Auth/commit/ba476a704bbe3dafc70c08fd425d9907d2f6538a)
+
+#### 
+- [Expanding list](https://github.com/jp-ryuji/ReactNativeReduxCasts_TechStack/commits/master)
+https://www.udemy.com/the-complete-react-native-and-redux-course/learn/v4/t/lecture/5744184
