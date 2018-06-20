@@ -1,4 +1,4 @@
-### Create a React Native app (with `create-react-native-app` command or `Expo XDE`)
+### Create a React Native app (with `create-react-native-app` or `Expo XDE`)
 ref: https://facebook.github.io/react-native/docs/getting-started.html -> `Quick Start`
 
   > A preferred way.
@@ -15,7 +15,7 @@ ref: https://facebook.github.io/react-native/docs/getting-started.html -> `Quick
 
 ---
 
-### Create a React Native app (with `react-native` command)
+### Create a React Native app (with `react-native`)
 ref: https://facebook.github.io/react-native/docs/getting-started.html -> `Building Projects with Native Code`
 
 #### Required software
