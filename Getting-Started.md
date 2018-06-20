@@ -155,5 +155,7 @@ or
 debugger;
 ```
 
+### [Performance](https://facebook.github.io/react-native/docs/performance.html)
+
 ### Style guides
 - https://www.nearform.com/blog/react-living-style-guides/
