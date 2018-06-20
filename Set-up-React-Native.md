@@ -3,9 +3,9 @@ ref: https://facebook.github.io/react-native/docs/getting-started.html -> `Quick
 
   > A preferred way over the `react-native` command.
   >
-  > You can use your own device to check an app.
+  > You can use your own device to check your app.
   >
-  > Use [`Expo XDE`](https://docs.expo.io/versions/v28.0.0/guides/up-and-running.html) or the following command
+  > Use [`Expo XDE`](https://docs.expo.io/versions/v28.0.0/guides/up-and-running.html) or the following command. Here's the [difference](https://docs.expo.io/versions/latest/workflow/create-react-native-app).
   ```
   $ app_name='<your_app_name>'
 
