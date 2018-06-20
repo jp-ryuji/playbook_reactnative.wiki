@@ -1,7 +1,7 @@
 ### Create a React Native app (with `create-react-native-app` or `Expo XDE`)
 ref: https://facebook.github.io/react-native/docs/getting-started.html -> `Quick Start`
 
-  > A preferred way.
+  > A preferred way over the `react-native` command.
   >
   > You can use your own device to check an app.
   >
