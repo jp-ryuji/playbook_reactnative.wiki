@@ -1,4 +1,8 @@
-### Create a React Native app (with `EXPO`)
+### Create a React Native app (with `create-react-native-app` command or `Expo XDE`)
+ref: https://facebook.github.io/react-native/docs/getting-started.html -> `Quick Start`
+
+  > A preferred way.
+  >
   > You can use your own device to check an app.
   >
   > Use [`Expo XDE`](https://docs.expo.io/versions/v28.0.0/guides/up-and-running.html) or the following command
@@ -12,7 +16,7 @@
 ---
 
 ### Create a React Native app (with `react-native` command)
-This is suited if you need to 
+ref: https://facebook.github.io/react-native/docs/getting-started.html -> `Building Projects with Native Code`
 
 #### Required software
 - xcode (The latest one)
