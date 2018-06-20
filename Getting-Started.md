@@ -28,23 +28,23 @@
         - Function Component
           ```js
           function HelloWorld(props) {
-            return <div>Hello ${props.name}</div>
+            return <Text>Hello {this.props.name}</Text>
           end
 
           const HelloWorld = props => {
             return (
-              <div>Hello ${props.name}</div>
+              <Text>Hello {this.props.name}</Text>
             );
             
             // The following is same as above.
-            // return <div>Hello ${props.name}</div>;
+            // return <Text>Hello {this.props.name}</Text>;
           };
           ```
         - Class Component
           ```js
           class HelloWorld extends React.Component {
             render() {
-              return <div>Hello ${props.name}</div>
+              return <Text>Hello {this.props.name}</Text>
             }
           }
           ```
