@@ -1,4 +1,20 @@
-### Required software
+### Create a React Native app (with `EXPO`)
+  > You can use your own device to check an app.
+  >
+  > Use [`Expo XDE`](https://docs.expo.io/versions/v28.0.0/guides/up-and-running.html) or the following command
+  ```
+  $ app_name='<your_app_name>'
+
+  $ create-react-native-app $app_name
+  ```
+  > eject する場合は `$ npm run eject` （元には戻せないので要注意）
+
+---
+
+### Create a React Native app (with `react-native` command)
+This is suited if you need to 
+
+#### Required software
 - xcode (The latest one)
 - [homebrew](https://brew.sh/)
 - node/npm
@@ -14,7 +30,7 @@
   $ npm install -g react-native-cli
   ```
 
-### Create a React Native app
+#### Commands
   ```
   $ app_name='<your_app_name>'
 
@@ -71,15 +87,3 @@
 
    Or you can use Genymotion.
   ```
-***
-
-### Create a React Native app with EXPO
-  > You can use your own device to check an app.
-  >
-  > Use [`Expo XDE`](https://docs.expo.io/versions/v28.0.0/guides/up-and-running.html) or the following command
-  ```
-  $ app_name='<your_app_name>'
-
-  $ create-react-native-app $app_name
-  ```
-  > eject する場合は `$ npm run eject` （元には戻せないので要注意）
