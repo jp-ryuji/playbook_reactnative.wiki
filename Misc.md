@@ -31,6 +31,7 @@
   - `--print-config`
   - `node_modules/eslint/conf/environments.js`
   - [Editor integration](https://eslint.org/docs/user-guide/integrations#editors)
+  - [Example](https://github.com/jp-ryuji/react-native-sample-with-tab-navigation/pull/1)
 - [Scriptular](http://scriptular.com/) A javascript regular expression editor
 - [jsComlete](https://jscomplete.com/repl/) REPL on the browser
 - [React Developer Tools](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=ja)
