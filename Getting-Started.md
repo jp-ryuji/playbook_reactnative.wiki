@@ -126,6 +126,8 @@ https://facebook.github.io/react-native/docs/getting-started.html
 
 > See: https://www.quora.com/What-is-the-best-UI-Kit-for-react-native
 
+- [Office UI Fabric](https://developer.microsoft.com/en-us/fabric)
+
 ### Libraries
 
 - [Awesome React Native](http://www.awesome-react-native.com/)
