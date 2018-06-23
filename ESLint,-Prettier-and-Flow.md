@@ -12,9 +12,10 @@ git commit -m 'Add package.json'
 ```
 
 - Setup
+> `eslint-plugin-jsx-a11y` and `eslint-plugin-react` are needed for `eslint-config-airbnb`.
+>
+> See more: https://github.com/airbnb/javascript/tree/master/packages/eslint-config-airbnb
 ```
-## eslint-plugin-jsx-a11y and eslint-plugin-react are needed for eslint-config-airbnb.
-## See more: https://github.com/airbnb/javascript/tree/master/packages/eslint-config-airbnb
 yarn add -D eslint babel-eslint eslint-config-airbnb eslint-plugin-jsx-a11y eslint-plugin-import eslint-plugin-react
 # or
 npm i -D eslint babel-eslint eslint-config-airbnb eslint-plugin-jsx-a11y eslint-plugin-import eslint-plugin-react
