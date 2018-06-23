@@ -13,11 +13,11 @@ git commit -m 'Add package.json'
 
 - Setup
 ```
-yarn add -D eslint babel-eslint eslint-config-airbnb eslint-plugin-import
+yarn add -D eslint babel-eslint eslint-config-airbnb eslint-plugin-jsx-a11y eslint-plugin-import
 # or
-npm i -D eslint babel-eslint eslint-config-airbnb eslint-plugin-import
+npm i -D eslint babel-eslint eslint-config-airbnb eslint-plugin-jsx-a11y eslint-plugin-import
 git add .
-git commit -m 'Run yarn add -D eslint babel-eslint eslint-config-airbnb eslint-plugin-import'
+git commit -m 'Run yarn add -D eslint babel-eslint eslint-config-airbnb eslint-plugin-jsx-a11y eslint-plugin-import'
 
 
 yarn add -D prettier eslint-config-prettier eslint-plugin-prettier
