@@ -4,6 +4,9 @@
   - [Managing Configuration in React Native](https://medium.com/differential/managing-configuration-in-react-native-cd2dfb5e6f7b)
 - [react-native-dotenv](https://stackoverflow.com/questions/33117227/setting-environment-variable-in-react-native)
 
+### Crash report tools
+- [bugsnag](https://www.bugsnag.com/)
+
 ### React.js
 - [custom-react-scripts](https://www.npmjs.com/package/custom-react-scripts)
 - Progressive Web App
