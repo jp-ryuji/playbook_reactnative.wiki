@@ -23,6 +23,7 @@
 ### npm
 - [peer-dependencies](https://nodejs.org/en/blog/npm/peer-dependencies/)
 - [yoga](https://github.com/facebook/yoga)
+- [react-native-gesture-handler](https://github.com/kmagiera/react-native-gesture-handler)
 
 ### flexbox
 - [flexboxfroggy](https://flexboxfroggy.com/#ja)
