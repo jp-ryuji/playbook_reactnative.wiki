@@ -40,7 +40,7 @@ git commit -m 'Add husky'
 vi package.json
 # -> See below
 git add .
-git commit -m 'Enable eslint work on precommit'
+git commit -m 'Enable eslint to work on precommit'
 ```
 - .eslintrc.json
 ```js
