@@ -79,6 +79,7 @@ git commit -m 'Enable eslint work on precommit'
 ```
 - package.json
 ```js
+  "scripts": {
     "precommit": "lint-staged",
     "lint:fix-all": "eslint --fix *.js **/*.js"
   },
