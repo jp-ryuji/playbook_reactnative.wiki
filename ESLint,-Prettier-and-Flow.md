@@ -3,10 +3,15 @@
 - Setup
 ```
 npm i -D eslint babel-eslint eslint-config-airbnb eslint-plugin-jsx-a11y eslint-plugin-react eslint-plugin-import
+# or
+yarn add -D eslint babel-eslint eslint-config-airbnb eslint-plugin-jsx-a11y eslint-plugin-react eslint-plugin-import
 git add .
 git commit -m 'Add eslint related libraries'
 
+
 npm i -D prettier eslint-config-prettier eslint-plugin-prettier
+# or
+yarn add -D prettier eslint-config-prettier eslint-plugin-prettier
 git add .
 git commit -m 'Add prettier related libraries'
 
@@ -16,6 +21,8 @@ git add .
 git commit -m 'Add .eslintrc.json'
 
 npm i -D lint-staged husky
+# or
+yarn add -D lint-staged husky
 git add .
 git commit -m 'Add husky'
 
