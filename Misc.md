@@ -19,6 +19,7 @@
 
 ### npm
 - [peer-dependencies](https://nodejs.org/en/blog/npm/peer-dependencies/)
+- [yoga](https://github.com/facebook/yoga)
 
 ### Misc
 - [inferno](https://github.com/infernojs/inferno) An extremely fast, React-like JavaScript library for building modern user interfaces
