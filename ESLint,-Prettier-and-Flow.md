@@ -17,14 +17,14 @@ yarn add -D eslint babel-eslint eslint-config-airbnb eslint-plugin-import
 # or
 npm i -D eslint babel-eslint eslint-config-airbnb eslint-plugin-import
 git add .
-git commit -m 'Add eslint related libraries'
+git commit -m 'Run yarn add -D eslint babel-eslint eslint-config-airbnb eslint-plugin-import'
 
 
 yarn add -D prettier eslint-config-prettier eslint-plugin-prettier
 # or
 npm i -D prettier eslint-config-prettier eslint-plugin-prettier
 git add .
-git commit -m 'Add prettier related libraries'
+git commit -m 'Run yarn add -D prettier eslint-config-prettier eslint-plugin-prettier'
 
 vi .eslintrc.json
 # -> See below
