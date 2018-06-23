@@ -1,17 +1,28 @@
 ## ESLint and Prettier
 ### For node
+```
+echo 'node_modules' >> .gitignore
+echo 'yarn-error.log' >> .gitignore
+git add .gitignore
+git commit -m 'Add .gitignore'
+
+yarn init
+git add package.json
+git commit -m 'Add package.json'
+```
+
 - Setup
 ```
-npm i -D eslint babel-eslint eslint-config-airbnb eslint-plugin-jsx-a11y eslint-plugin-react eslint-plugin-import
-# or
 yarn add -D eslint babel-eslint eslint-config-airbnb eslint-plugin-jsx-a11y eslint-plugin-react eslint-plugin-import
+# or
+npm i -D eslint babel-eslint eslint-config-airbnb eslint-plugin-jsx-a11y eslint-plugin-react eslint-plugin-import
 git add .
 git commit -m 'Add eslint related libraries'
 
 
-npm i -D prettier eslint-config-prettier eslint-plugin-prettier
-# or
 yarn add -D prettier eslint-config-prettier eslint-plugin-prettier
+# or
+npm i -D prettier eslint-config-prettier eslint-plugin-prettier
 git add .
 git commit -m 'Add prettier related libraries'
 
@@ -20,9 +31,9 @@ vi .eslintrc.json
 git add .
 git commit -m 'Add .eslintrc.json'
 
-npm i -D lint-staged husky
-# or
 yarn add -D lint-staged husky
+# or
+npm i -D lint-staged husky
 git add .
 git commit -m 'Add husky'
 
