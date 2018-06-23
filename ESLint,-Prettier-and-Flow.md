@@ -1,6 +1,6 @@
 ### For node
 - Setup
-```js
+```
 npm i -D eslint babel-eslint eslint-config-airbnb eslint-plugin-jsx-a11y eslint-plugin-react eslint-plugin-import
 git add .
 git commit -m 'Add eslint related libraries'
@@ -18,41 +18,43 @@ npm i -D lint-staged husky
 git add .
 git commit -m 'Add husky'
 
-
+vi package.json
+# -> See below
 git add .
 git commit -m 'Enable eslint work on precommit'
-
 ```
 - .eslintrc.json
 ```js
 {
   "root": true,
+  "env": {
+    "es6": true,
+    "node": true
+  },
   "parserOptions": {
     "ecmaVersion": 2017,
     "sourceType": "module"
   },
-  "env": {
-    "node": true
-  },
   "parser": "babel-eslint",
   "extends": [
     "airbnb",
-    "prettier"
+    "plugin:prettier/recommended"
   ],
   "plugins": [
     "prettier"
   ],
   "rules": {
-    "prettier/prettier": ["error", {
+    "prettier/prettier": [2, {
       "singleQuote": true,
       "bracketSpacing": true,
-      "jsxBracketSameLine": true,
-      "printWidth": 120
+      "printWidth": 150
     }],
-    "no-console": "off",
-    "no-unused-vars": [ "error", { "argsIgnorePattern": "^_" } ],
-    "func-names": ["error", "as-needed"],
-    "prefer-destructuring": ["error", { "VariableDeclarator": { "object": true, "array": false }}]
+    "func-names": [2, "as-needed"],
+    "max-len": [2, { "ignoreComments": true }],
+    "no-console": 0,
+    "no-underscore-dangle": [2, { "allowAfterThis": true }],
+    "no-unused-vars": [2, { "argsIgnorePattern": "^_" }],
+    "prefer-destructuring": [2, { "VariableDeclarator": { "object": true, "array": false }}]
   }
 }
 ```
