@@ -6,6 +6,4 @@ Here's [the document](https://facebook.github.io/jest/docs/en/getting-started.ht
 
 [Enzyme](https://github.com/airbnb/enzyme)
 
-> `React Native at Airbnb@medium`(https://medium.com/airbnb-engineering/react-native-at-airbnb-f95aa460be1c)
->
-> Airbnb announced that they would stop using React Native in June, 2018.
+> [`React Native at Airbnb@medium`](https://medium.com/airbnb-engineering/react-native-at-airbnb-f95aa460be1c) ( Airbnb announced that they would stop using React Native in June, 2018 ([Japanese translation](https://github.com/react-native-jp/react-native-at-airbnb-jp-translation)))
