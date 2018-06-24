@@ -94,6 +94,8 @@ git commit -m 'Enable eslint to work on precommit'
   },
 ```
 
+> Add `--no-verify` to bypass: `git commit -m '<message>' --no-verify`
+
 ### For React Native
 
 ## Flow
