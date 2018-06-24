@@ -99,6 +99,45 @@ git commit -m 'Enable eslint to work on precommit'
 > Add `--no-verify` to bypass: `git commit -m '<message>' --no-verify`
 
 ### For React Native
+- .eslintrc.json
+```js
+{
+  "root": true,
+  "env": {
+    "es6": true,
+    "node": true
+  },
+  "parserOptions": {
+    "ecmaVersion": 2017,
+    "sourceType": "module"
+  },
+  "parser": "babel-eslint",
+  "extends": [
+    "airbnb",
+    "plugin:prettier/recommended",
+    "plugin:react/recommended",
+    "prettier/react"
+  ],
+  "plugins": [
+    "prettier",
+    "react"
+  ],
+  "rules": {
+    "prettier/prettier": [2, {
+      "singleQuote": true,
+      "bracketSpacing": true,
+      "jsxBracketSameLine": true,
+      "printWidth": 150
+    }],
+    "func-names": [2, "as-needed"],
+    "max-len": [2, { "code": 150, "ignoreComments": true }],
+    "no-console": 0,
+    "no-underscore-dangle": 0,
+    "no-unused-vars": [2, { "argsIgnorePattern": "^_" }],
+    "prefer-destructuring": [2, { "VariableDeclarator": { "object": true, "array": false }}]
+  }
+}
+```
 
 ## Flow
 ```
