@@ -95,3 +95,11 @@ git commit -m 'Enable eslint to work on precommit'
 ```
 
 ### For React Native
+
+## Flow
+```
+yarn global add flow-typed
+```
+
+
+https://qiita.com/zaki-yama/items/3567b316f0fb62986809
