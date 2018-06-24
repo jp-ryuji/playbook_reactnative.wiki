@@ -18,6 +18,7 @@ git commit -m 'Add package.json'
 ```
 npx install-peerdeps --dev eslint-config-airbnb
 rm package-lock.json
+yarn add -D babel-eslint
 yarn install
 # or
 npm i -D eslint babel-eslint eslint-config-airbnb eslint-plugin-import eslint-plugin-jsx-a11y eslint-plugin-react
