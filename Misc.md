@@ -69,3 +69,6 @@
     - [graphql-rubyの話](https://qiita.com/193/items/bf9842af0e1df8fb7226)
     - [GraphQL Ruby](http://graphql-ruby.org/)
 - [Falcor](https://github.com/Netflix/falcor) A JavaScript library for efficient data fetching
+
+### JavaScript (ja)
+- [async/await](https://mae.chab.in/archives/59793)
