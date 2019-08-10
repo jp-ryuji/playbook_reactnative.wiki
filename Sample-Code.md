@@ -114,7 +114,7 @@ You can test the following code [here](https://stephengrider.github.io/JSPlaygro
 >
 > Whenever application state changes, a mapStateToProps function will rerun and pass in a new set of props or component which causes the component to render. (In short, state change -> new props)
 ```js
-// `Action` is a JavaScript object that tells the reducer how to change its data.
+// `Action` is a JavaScript object that tells the reducer how to change its data. It should have a `type` property.
 // `Reducer (in Store)` is a function that returns some data.
 // `State (in Store)` is data for our app to use.
 // `Store` is an object that holds the application's data.
