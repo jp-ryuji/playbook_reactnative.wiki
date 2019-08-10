@@ -148,7 +148,7 @@ store.getState();
 ```
 
 ### JavaScript
-- Arrow function (The following two are equivalent.
+- Arrow function (The following two are equivalent.)
 ```js
 const mapStateToProps = state => {
   return { libraries: state.libraries };
