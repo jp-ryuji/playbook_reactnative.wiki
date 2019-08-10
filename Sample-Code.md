@@ -116,7 +116,8 @@ You can test the following code [here](https://stephengrider.github.io/JSPlaygro
 ```js
 // `Action` is a JavaScript object that tells the reducer how to change its data.
 // `Reducer (in Store)` is a function that returns some data.
-// `State (in Store)` is data for our app to use,
+// `State (in Store)` is data for our app to use.
+// `Store` is an object that holds the application's data.
 
 const reducer = (state = [], action) => {
   switch (action.type) {
