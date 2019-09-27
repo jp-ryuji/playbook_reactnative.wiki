@@ -166,3 +166,7 @@ const mapStateToProps = state => ({
 - [Login form with email and password](https://github.com/jp-ryuji/ReactNativeReduxCasts_Auth/commit/0943b6be60b6eacebcfa613624ebad41a2dc3c88)
 - [Spinner](https://github.com/jp-ryuji/ReactNativeReduxCasts_Auth/commit/ba476a704bbe3dafc70c08fd425d9907d2f6538a)
 
+---
+
+- state
+影響範囲が、そのコンポーネント内の時だけ使える。
