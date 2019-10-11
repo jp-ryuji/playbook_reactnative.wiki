@@ -8,6 +8,7 @@
 - [bugsnag](https://www.bugsnag.com/)
 
 ### React.js
+- [qiita 今から始めるReact入門 〜 React の基本](https://qiita.com/TsutomuNakamura/items/72d8cf9f07a5a30be048)
 - [custom-react-scripts](https://www.npmjs.com/package/custom-react-scripts)
 - Progressive Web App
   - Service Worker
@@ -18,6 +19,7 @@
 - [react-boilerplate](https://github.com/react-boilerplate/react-boilerplate)
 
 ### redux related
+- [qiita Redux入門【ダイジェスト版】10分で理解するReduxの基礎](https://qiita.com/kitagawamac/items/49a1f03445b19cf407b7)
 - [reselect](https://github.com/reduxjs/reselect)
 
 ### npm
