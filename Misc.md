@@ -9,7 +9,7 @@
 
 ### React.js
 - [qiita 今から始めるReact入門 〜 React の基本](https://qiita.com/TsutomuNakamura/items/72d8cf9f07a5a30be048)
-  - `github.com/jp-ryuji/react-js-tutorial`
+  - https://github.com/jp-ryuji/react_js_tutorial
 - [custom-react-scripts](https://www.npmjs.com/package/custom-react-scripts)
 - Progressive Web App
   - Service Worker
