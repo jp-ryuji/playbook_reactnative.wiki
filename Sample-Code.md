@@ -65,7 +65,8 @@ ReactDOM.render(<Button />, mountNode);
      :
    onClick={props.selectNumber(number)}
 
-   // better （public class fields syntax で bind を省略可能）
+   // better
+   // public class fields syntax で bind を省略可能。
    handleClick = number => props.selectNumber(number);
    onClick={this.handleClick(number)}
    ```
