@@ -16,7 +16,7 @@
   - Contents
     - albums ([Official Sample Code](https://github.com/StephenGrider/ReactNativeReduxCasts/tree/master/albums) / [My Sample Code](https://github.com/jp-ryuji/ReactNativeReduxCasts_Albums))
       - props (children)
-        - props is for parents to child communication
+        - props is for parents to child communication （親コンポーネントから、子コンポーネントへ渡す）
         - readonly
       - state, setState
         - state is for components internal record keeping
