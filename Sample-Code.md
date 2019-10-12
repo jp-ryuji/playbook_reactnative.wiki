@@ -41,6 +41,11 @@ ReactDOM.render(<Button />, mountNode);
 
 ### Event handler
 > The `onClick` handler needs a function reference (without ()), not a function call (with ()).
+ 
+> ↓の最後の better の実装は、public class fields syntax というもので、@babel/plugin-proposal-class-properties が必要。
+>
+> [qiitaの参考記事](https://qiita.com/TsutomuNakamura/items/72d8cf9f07a5a30be048#%E8%A3%9C%E8%B6%B3-public-class-fields-syntax-%E3%81%AB%E3%82%88%E3%82%8Bbind-%E3%81%AE%E8%A8%98%E8%BC%89%E3%81%AE%E7%9C%81%E7%95%A5
+)
   ```js
    // wrong
    onClick={props.selectNumber(number)}
@@ -60,7 +65,7 @@ ReactDOM.render(<Button />, mountNode);
      :
    onClick={props.selectNumber(number)}
 
-   // better
+   // better （public class fields syntax で bind を省略可能）
    handleClick = number => props.selectNumber(number);
    onClick={this.handleClick(number)}
    ```
