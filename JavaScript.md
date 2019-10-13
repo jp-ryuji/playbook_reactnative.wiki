@@ -5,3 +5,5 @@ https://github.com/getify/You-Dont-Know-JS
   - resolve, reject
 - axios
 - lodash
+- `Object.assign
+  - `var b = Object.assign({}, a, {name: "Bar"});`
