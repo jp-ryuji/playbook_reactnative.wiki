@@ -8,9 +8,20 @@ https://github.com/getify/You-Dont-Know-JS
 
 ## immutability
 ### Object
-- `Object.assign`
-  - `var b = Object.assign({}, a, {name: "Bar"});`
+- Object.assign
+  ```
+  var b = Object.assign({}, a, {name: "Bar"});
+  ```
 
 ### 配列
-- `concat`
-  - `var b = a.concat(3);`
+- concat
+  ```
+  > var a = [0, 1, 2];
+  undefined
+  > var b = a.concat(3);
+  undefined
+  > a
+  [ 0, 1, 2 ]
+  > b
+  [ 0, 1, 2, 3 ]
+  ```
