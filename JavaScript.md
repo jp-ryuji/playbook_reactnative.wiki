@@ -7,14 +7,16 @@ https://github.com/getify/You-Dont-Know-JS
 - lodash
 
 ## immutability
+※参考: https://qiita.com/TsutomuNakamura/items/a78514a61ede444bd074#imutable-javascript
+
 ### Object
-- Object.assign
+- Object.assign()
   ```
   var b = Object.assign({}, a, {name: "Bar"});
   ```
 
 ### 配列
-- concat
+- Array.prototype.concat()
   ```
   > var a = [0, 1, 2];
   undefined
@@ -36,3 +38,9 @@ https://github.com/getify/You-Dont-Know-JS
   > a
   [ 0, 1, 2 ]
   ```
+- 新しいObjectや配列を作成する関数
+  - Object.assign()
+  - Array.prototype.concat()
+  - Array.prototype.filter()
+  - Array.prototype.map()
+  - Array.prototype.reduce()
