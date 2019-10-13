@@ -44,3 +44,9 @@ https://github.com/getify/You-Dont-Know-JS
   - Array.prototype.filter()
   - Array.prototype.map()
   - Array.prototype.reduce()
+
+- spread 演算子を使う
+  ```
+  var a = {name: "Foo", age: 35};
+  var b = {...a, name: "Bar"};
+  ```
