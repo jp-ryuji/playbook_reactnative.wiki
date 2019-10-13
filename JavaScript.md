@@ -25,3 +25,14 @@ https://github.com/getify/You-Dont-Know-JS
   > b
   [ 0, 1, 2, 3 ]
   ```
+- Array.prototype.filter()
+  ```
+  > a
+  [ 0, 1, 2 ]
+  > var b = a.filter((val) => val !== 2)
+  undefined
+  > b
+  [ 0, 1 ]
+  > a
+  [ 0, 1, 2 ]
+  ```
