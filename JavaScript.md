@@ -6,6 +6,13 @@ https://github.com/getify/You-Dont-Know-JS
 - axios
 - lodash
 
+## パッケージ管理
+- CommonJS （設定ファイルで、まだ使われる）
+  - module.exports / require
+- ES2015
+  - import / export
+- Webpack
+
 ## immutability
 ※参考: https://qiita.com/TsutomuNakamura/items/a78514a61ede444bd074#imutable-javascript
 
