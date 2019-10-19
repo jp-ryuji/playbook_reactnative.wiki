@@ -12,6 +12,7 @@ https://github.com/getify/You-Dont-Know-JS
 - ES2015
   - import / export
 - Webpack
+  - https://www.youtube.com/watch?v=9kJVYpOqcVU
 
 ## immutability
 ※参考: https://qiita.com/TsutomuNakamura/items/a78514a61ede444bd074#imutable-javascript
