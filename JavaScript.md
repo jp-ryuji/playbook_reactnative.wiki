@@ -14,6 +14,9 @@ https://github.com/getify/You-Dont-Know-JS
 - Webpack
   - https://ics.media/entry/12140/
 
+- npm
+  - npx ローカルにインストールしたnpmパッケージを実行する。
+
 ## immutability
 ※参考: https://qiita.com/TsutomuNakamura/items/a78514a61ede444bd074#imutable-javascript
 
