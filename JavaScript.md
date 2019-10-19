@@ -12,7 +12,7 @@ https://github.com/getify/You-Dont-Know-JS
 - ES2015
   - import / export
 - Webpack
-  - [Webpack Tutorial - Replace Gulp/Grunt plugins with a single tool](https://www.youtube.com/watch?v=9kJVYpOqcVU)
+  - https://ics.media/entry/12140/
 
 ## immutability
 ※参考: https://qiita.com/TsutomuNakamura/items/a78514a61ede444bd074#imutable-javascript
