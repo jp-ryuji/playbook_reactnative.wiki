@@ -61,3 +61,9 @@ https://github.com/getify/You-Dont-Know-JS
   var a = {name: "Foo", age: 35};
   var b = {...a, name: "Bar"};
   ```
+
+## 正規表現
+
+```
+/^\d+$/.test(value);
+```
