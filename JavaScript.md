@@ -67,3 +67,11 @@ https://github.com/getify/You-Dont-Know-JS
 ```
 /^\d+$/.test(value);
 ```
+
+## サンプルコード
+
+- Rubyのtryのようなもの
+https://stackoverflow.com/questions/19285422/javascript-equivalent-of-rails-try-method
+```
+const format = (this.model.work || {}).format || this.model.format || this.format;
+```
