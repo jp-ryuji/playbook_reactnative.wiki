@@ -1,3 +1,34 @@
+# 型
+```typescript
+// boolean
+// number
+// string
+let a: boolean = true;
+let b = true; // 型を省ける
+
+// any
+// void
+function func(a: number, b: boolean) : number {
+  return a;
+}
+
+// Array
+let ary: string[] = ["a", "b"];
+
+// Object
+// → interfaceの定義が必要
+interface Foo {
+  a: number,
+  b: number | null,
+  c?: number
+}
+
+let obj: Foo = { a: 10, b: null };
+
+// undefined
+// nullable
+```
+
 # コマンド
 - tsc
   - TypeScriptをJavaScriptにコンパイルするためのコマンド
