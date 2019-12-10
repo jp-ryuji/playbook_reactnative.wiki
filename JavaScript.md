@@ -17,6 +17,18 @@ https://github.com/getify/You-Dont-Know-JS
 - npm
   - npx ローカルにインストールしたnpmパッケージを実行する。
 
+## コマンド
+```
+npm init
+
+npm install --save <library>
+
+npx tsc --init
+
+# 実行
+node <js file>
+```
+
 ## immutability
 ※参考: https://qiita.com/TsutomuNakamura/items/a78514a61ede444bd074#imutable-javascript
 
