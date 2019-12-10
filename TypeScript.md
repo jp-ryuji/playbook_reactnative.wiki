@@ -6,6 +6,7 @@
     ```
 
 - 型定義のインストール（実行時には必要ないので`--save-dev`を付ける）
-```
-eg$ npm install --save-dev @types/node
-```
+  - library本体とは別にインストールが必要
+    ```
+    eg$ npm install --save-dev @types/node
+    ```
