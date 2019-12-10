@@ -1,7 +1,11 @@
 # コマンド
 - tsc
   - TypeScriptをJavaScriptにコンパイルするためのコマンド
+    ```
+    npm g install typescript
+    ```
 
+- 型定義のインストール
 ```
-npm g install typescript
+eg$ npm install --save-dev @types/node
 ```
