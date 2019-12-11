@@ -42,5 +42,5 @@ let obj: Foo = { a: 10, b: null };
     eg$ npm install --save-dev @types/node
     ```
 
-# tsling.config
+# tslint
 - https://palantir.github.io/tslint/rules/interface-over-type-literal/
