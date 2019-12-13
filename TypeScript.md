@@ -91,6 +91,17 @@ sendRequest('Send this!', (response) => {
     tsc --init
     ```
 
+- tsconfig.jsonで使いそうなもの
+```
+  "compilerOptions": {
+    // "sourceMap": true,                     /* Generates corresponding '.map' file. */
+    // "outDir": "./",                        /* Redirect output structure to the directory. */
+    // "rootDir": "./",                       /* Specify the root directory of input files. Use to control the output directory structure with --outDir. */
+    // "removeComments": true,                /* Do not emit comments to output. */
+  }
+}
+```
+
 - 型定義のインストール（実行時には必要ないので`--save-dev`を付ける）
   - library本体とは別にインストールが必要だが、対応しているパッケージも増えてきており、その場合は不要
     ```
@@ -106,4 +117,4 @@ sendRequest('Send this!', (response) => {
 
 # debug
 - `tsconfig.json`で`sourceMap: true`にして、ブラウザの`Sources`でbreak pointが打てるようになる。
-https://www.udemy.com/course/understanding-typescript/learn/lecture/16888188#overview
+> https://www.udemy.com/course/understanding-typescript/learn/lecture/16888188#overview
