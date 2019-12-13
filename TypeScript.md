@@ -74,6 +74,7 @@ sendRequest('Send this!', (response) => {
 });
 
 // unknown
+// never
 ```
 
 # コマンド
@@ -81,6 +82,13 @@ sendRequest('Send this!', (response) => {
   - TypeScriptをJavaScriptにコンパイルするためのコマンド
     ```
     npm g install typescript
+
+    // watch mode
+    tsc <file> -w
+    tsc -w
+
+    // tsconfig.json作成
+    tsc --init
     ```
 
 - 型定義のインストール（実行時には必要ないので`--save-dev`を付ける）
@@ -95,3 +103,7 @@ sendRequest('Send this!', (response) => {
 
 # 関数
 - typeof
+
+# debug
+- `tsconfig.json`で`sourceMap: true`にして、ブラウザの`Sources`でbreak pointが打てるようになる。
+https://www.udemy.com/course/understanding-typescript/learn/lecture/16888188#overview
