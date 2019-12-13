@@ -42,6 +42,10 @@ enum Role { ADMIN = 0, READ_ONLY= 1, AUTHOR = 2 };
 
 // literal types
 resultConversion = 'as-number' | 'as-text'
+
+// Type Aliases | Custom Types
+type Combinable = number | string;
+type ConversionDescriptor = 'as-number' | 'as-text';
 ```
 
 # コマンド
