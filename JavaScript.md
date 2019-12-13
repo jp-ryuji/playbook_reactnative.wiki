@@ -80,6 +80,8 @@ node <js file>
   ```
   let str = '5';
   +str; // => キャストされる
+
+　something.toString();
   ```
 
 ## 正規表現
