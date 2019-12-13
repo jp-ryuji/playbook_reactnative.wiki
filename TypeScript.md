@@ -72,6 +72,8 @@ sendRequest('Send this!', (response) => {
   console.log(response);
   return true;
 });
+
+// unknown
 ```
 
 # コマンド
