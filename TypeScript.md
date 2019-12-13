@@ -1,7 +1,7 @@
 # 型
 ```typescript
 // boolean
-// number（float等もこれで扱う）
+// number（no differentiations between integers of floats）
 // string
 let a: boolean = true;
 let b = true; // 型を省ける
