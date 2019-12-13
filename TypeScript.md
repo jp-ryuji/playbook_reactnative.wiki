@@ -1,7 +1,7 @@
 # 型
 ```typescript
 // boolean
-// number
+// number（float等もこれで扱う）
 // string
 let a: boolean = true;
 let b = true; // 型を省ける
