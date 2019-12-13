@@ -3,6 +3,7 @@
 // boolean
 // number（no differentiations between integers of floats）
 // string
+// 注意： The core primitive types in TypeScript are all lowercase.
 let a: boolean = true;
 let b = true; // 型を省ける
 
@@ -45,3 +46,6 @@ let obj: Foo = { a: 10, b: null };
 # tslint
 - https://palantir.github.io/tslint/rules/interface-over-type-literal/
 - https://stackoverflow.com/questions/37233735/typescript-interfaces-vs-types
+
+# 関数
+- typeof
