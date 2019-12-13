@@ -54,6 +54,12 @@ const u1: User = { name: 'Max', age: 30 };
 // 以下は、addというfunctionをCombineValuesに代入している例
 let CombineValues: (a: number, b: number) => number;
 CombineValues = add;
+
+// Function Types and Callbacks
+function addAndHandle(n1: number, n2: number, cb: (num: number) => void) {
+  const result = n1 + n2;
+  cb(result);
+}
 ```
 
 # コマンド
