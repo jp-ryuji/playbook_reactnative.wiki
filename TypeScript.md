@@ -37,6 +37,8 @@ let role: [number, string] = [1, 'admin'];
 // enum
 // 値は全て大文字ある必要は*ない*
 enum Role { ADMIN, READ_ONLY, AUTHOR };
+enum Role { ADMIN = 5, READ_ONLY, AUTHOR };
+enum Role { ADMIN = 0, READ_ONLY= 1, AUTHOR = 2 };
 ```
 
 # コマンド
