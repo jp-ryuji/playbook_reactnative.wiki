@@ -120,6 +120,8 @@ sendRequest('Send this!', (response) => {
 > https://www.udemy.com/course/understanding-typescript/learn/lecture/16888188#overview
 
 # VSCode Extension
+## Debug
+https://code.visualstudio.com/docs/typescript/typescript-debugging
 - ESLint
 - Prettier
 - Debugger for Chrome
