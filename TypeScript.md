@@ -33,6 +33,10 @@ let obj: Foo = { a: 10, b: null };
 // tuple
 // 要素の型が決まったArray
 let role: [number, string] = [1, 'admin'];
+
+// enum
+// 値は全て大文字ある必要は*ない*
+enum Role { ADMIN, READ_ONLY, AUTHOR };
 ```
 
 # コマンド
