@@ -23,6 +23,8 @@ npm init
 
 npm install --save <library>
 
+npm install --save-dev <library>
+
 npx tsc --init
 
 # 実行
