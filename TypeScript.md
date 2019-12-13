@@ -15,6 +15,7 @@ function func(a: number, b: boolean) : number {
 
 // Array
 let ary: string[] = ["a", "b"];
+let aryAny: any[] = ["a", 1, true];
 
 // Object
 // → interfaceの定義が必要
