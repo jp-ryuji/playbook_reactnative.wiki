@@ -49,6 +49,11 @@ type ConversionDescriptor = 'as-number' | 'as-text';
 
 type User = { name: string; age: number };
 const u1: User = { name: 'Max', age: 30 };
+
+// Function as Types
+// 以下は、addというfunctionをCombineValuesに代入している例
+let CombineValues: (a: number, b: number) => number;
+CombineValues = add;
 ```
 
 # コマンド
