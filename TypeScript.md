@@ -118,3 +118,8 @@ sendRequest('Send this!', (response) => {
 # debug
 - `tsconfig.json`で`sourceMap: true`にして、ブラウザの`Sources`でbreak pointが打てるようになる。
 > https://www.udemy.com/course/understanding-typescript/learn/lecture/16888188#overview
+
+# VSCode Extension
+- ESLint
+- Prettier
+- Debugger for Chrome
