@@ -29,6 +29,10 @@ let obj: Foo = { a: 10, b: null };
 
 // undefined
 // nullable
+
+// tuple
+// 要素の型が決まったArray
+let role: [number, string] = [1, 'admin'];
 ```
 
 # コマンド
