@@ -88,8 +88,11 @@ sendRequest('Send this!', (response) => {
     tsc -w
 
     // tsconfig.json作成
+    // https://www.typescriptlang.org/docs/handbook/tsconfig-json.html
     tsc --init
     ```
+  - Compiler Option
+    > https://www.typescriptlang.org/docs/handbook/compiler-options.html
 
 - tsconfig.jsonで使いそうなもの
 ```
@@ -121,6 +124,7 @@ sendRequest('Send this!', (response) => {
 
 # VSCode Extension
 ## Debug
+https://www.udemy.com/course/understanding-typescript/learn/lecture/16888214#overview
 https://code.visualstudio.com/docs/typescript/typescript-debugging
 - ESLint
 - Prettier
