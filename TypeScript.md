@@ -46,6 +46,9 @@ resultConversion = 'as-number' | 'as-text'
 // Type Aliases | Custom Types
 type Combinable = number | string;
 type ConversionDescriptor = 'as-number' | 'as-text';
+
+type User = { name: string; age: number };
+const u1: User = { name: 'Max', age: 30 };
 ```
 
 # コマンド
