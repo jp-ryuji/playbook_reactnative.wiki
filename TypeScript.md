@@ -39,6 +39,9 @@ let role: [number, string] = [1, 'admin'];
 enum Role { ADMIN, READ_ONLY, AUTHOR };
 enum Role { ADMIN = 5, READ_ONLY, AUTHOR };
 enum Role { ADMIN = 0, READ_ONLY= 1, AUTHOR = 2 };
+
+// literal types
+resultConversion = 'as-number' | 'as-text'
 ```
 
 # コマンド
