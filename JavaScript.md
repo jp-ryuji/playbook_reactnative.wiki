@@ -82,6 +82,13 @@ sports.push('basketball');
   var b = {...a, name: "Bar"};
   ```
 
+- spread operator
+  ```
+  const person = { name: "Foo", age: 10 };
+  const copiedPerson = person; // これは、referenceがコピーされている = 同じオブジェクトを見ている
+  const copiedPerson = { ...person }; // コピーを作成
+  ```
+
 - キャスト
   ```
   let str = '5';
