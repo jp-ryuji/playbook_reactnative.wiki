@@ -146,5 +146,16 @@ https://code.visualstudio.com/docs/typescript/typescript-debugging
 - Prettier
 - Debugger for Chrome
 
+# Class
+```
+class Product {
+  private isListed: boolean;
+ 
+  constructor(public name: string, private pr: number) {
+    this.isListed = true;
+  }
+}
+```
+
 # Misc.
 - readonly
