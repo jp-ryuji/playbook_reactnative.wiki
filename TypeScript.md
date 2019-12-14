@@ -161,4 +161,23 @@ class Product {
 - protected propertyは、継承先のクラスでアクセス出来る。
 
 # Misc.
-- readonly
+## readonly
+## Singleton pattern
+https://www.udemy.com/course/understanding-typescript/learn/lecture/16888290#overview
+```typescript
+class AccountingDepartment extends Department {
+  private static instance: AccountingDepartment;
+
+  private constructor(id: string, private reports: string[]) {
+    super(id, 'Accounting');
+    this.lastReport = reports[0];
+  }
+
+  static getInstance() {
+    if (AccountingDepartment.instance) {
+      return this.instance;
+    }
+    this.instance = new AccountingDepartment('d2', []);
+    return this.instance;
+  }
+```
