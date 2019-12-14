@@ -114,3 +114,8 @@ https://stackoverflow.com/questions/19285422/javascript-equivalent-of-rails-try-
 ```
 const format = (this.model.work || {}).format || this.model.format || this.format;
 ```
+
+# throw
+```javascript
+throw new Error('...');
+```
