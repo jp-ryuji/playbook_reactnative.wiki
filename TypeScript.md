@@ -1,3 +1,5 @@
+https://www.typescriptlang.org/docs/home.html
+
 # 型
 ```typescript
 // boolean
