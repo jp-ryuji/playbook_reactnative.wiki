@@ -115,6 +115,14 @@ sendRequest('Send this!', (response) => {
 - https://palantir.github.io/tslint/rules/interface-over-type-literal/
 - https://stackoverflow.com/questions/37233735/typescript-interfaces-vs-types
 
+## Arrow Function
+```
+const add = (a: number, b: number) => a + b;
+
+// default value
+const add = (a: number, b: number = 1) => a + b;
+```
+
 # 関数
 - typeof
 
