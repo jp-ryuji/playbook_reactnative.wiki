@@ -32,6 +32,7 @@ node <js file>
 ```
 
 # this
+- this refers to the thing which is responsible for calling a method. (e.g. accounting.describe() の時は、accounting) 
 - classのmethod内では、thisはクラス全体を表す。
 
 # immutability
