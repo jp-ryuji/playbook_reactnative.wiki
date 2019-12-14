@@ -150,6 +150,7 @@ https://code.visualstudio.com/docs/typescript/typescript-debugging
 ```
 class Product {
   private isListed: boolean;
+  private employees: string[] = [];
  
   constructor(public name: string, private pr: number) {
     this.isListed = true;
