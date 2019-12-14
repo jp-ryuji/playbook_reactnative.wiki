@@ -1,4 +1,6 @@
-https://www.typescriptlang.org/docs/home.html
+# 学習するためのリソース
+- https://www.typescriptlang.org/docs/home.html
+- https://www.udemy.com/course/understanding-typescript
 
 # 型
 ```typescript
