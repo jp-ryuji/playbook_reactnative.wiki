@@ -113,6 +113,9 @@ sports.push('basketball');
 https://stackoverflow.com/questions/19285422/javascript-equivalent-of-rails-try-method
 ```
 const format = (this.model.work || {}).format || this.model.format || this.format;
+
+const obj = { a: "a", b: { c: { d: "d" } } };
+console.log((obj.b.e || {}).f);
 ```
 
 # throw
