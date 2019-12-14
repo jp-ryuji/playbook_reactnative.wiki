@@ -152,7 +152,7 @@ class Product {
   private isListed: boolean;
   private employees: string[] = [];
  
-  constructor(public name: string, private pr: number) {
+  constructor(public name: string, private pr: number, public admins: string[]) {
     this.isListed = true;
   }
 }
