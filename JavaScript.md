@@ -6,7 +6,7 @@ https://github.com/getify/You-Dont-Know-JS
 - axios
 - lodash
 
-## パッケージ管理
+# パッケージ管理
 - CommonJS （設定ファイルで、まだ使われる）
   - module.exports / require
 - ES2015
@@ -17,7 +17,7 @@ https://github.com/getify/You-Dont-Know-JS
 - npm
   - npx ローカルにインストールしたnpmパッケージを実行する。
 
-## コマンド
+# コマンド
 ```
 npm init
 
@@ -31,7 +31,10 @@ npx tsc --init
 node <js file>
 ```
 
-## immutability
+# this
+- classのmethod内では、thisはクラス全体を表す。
+
+# immutability
 ※参考: https://qiita.com/TsutomuNakamura/items/a78514a61ede444bd074#imutable-javascript
 > constに関して、ArrayやObjectは、referenceなので、アドレス番号が買われなければ良い。
 
@@ -40,13 +43,13 @@ const sports = ['tennis'];
 sports.push('basketball');
 ```
 
-### Object
+## Object
 - Object.assign()
   ```
   var b = Object.assign({}, a, {name: "Bar"});
   ```
 
-### 配列
+## 配列
 - Array.prototype.concat()
   ```
   > var a = [0, 1, 2];
@@ -97,13 +100,13 @@ sports.push('basketball');
   something.toString();
   ```
 
-## 正規表現
+# 正規表現
 
 ```
 /^\d+$/.test(value);
 ```
 
-## サンプルコード
+# サンプルコード
 
 - Rubyのtryのようなもの
 https://stackoverflow.com/questions/19285422/javascript-equivalent-of-rails-try-method
