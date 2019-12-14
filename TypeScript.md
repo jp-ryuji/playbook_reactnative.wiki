@@ -145,3 +145,6 @@ https://code.visualstudio.com/docs/typescript/typescript-debugging
 - ESLint
 - Prettier
 - Debugger for Chrome
+
+# Misc.
+- readonly
