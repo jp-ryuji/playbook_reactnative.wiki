@@ -147,7 +147,7 @@ https://code.visualstudio.com/docs/typescript/typescript-debugging
 - Debugger for Chrome
 
 # Class
-```
+```typescript
 class Product {
   private isListed: boolean;
   private employees: string[] = [];
