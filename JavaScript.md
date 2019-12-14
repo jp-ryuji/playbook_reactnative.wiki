@@ -33,6 +33,12 @@ node <js file>
 
 ## immutability
 ※参考: https://qiita.com/TsutomuNakamura/items/a78514a61ede444bd074#imutable-javascript
+> constに関して、ArrayやObjectは、referenceなので、アドレス番号が買われなければ良い。
+
+```
+const sports = ['tennis'];
+sports.push('basketball');
+```
 
 ### Object
 - Object.assign()
