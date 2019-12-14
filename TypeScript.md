@@ -115,7 +115,15 @@ sendRequest('Send this!', (response) => {
 - https://palantir.github.io/tslint/rules/interface-over-type-literal/
 - https://stackoverflow.com/questions/37233735/typescript-interfaces-vs-types
 
-## Arrow Function
+# this
+https://www.udemy.com/course/understanding-typescript/learn/lecture/16888250#overview
+```
+describe(this.Department) {
+
+}
+```
+
+# Arrow Function
 ```
 const add = (a: number, b: number) => a + b;
 
