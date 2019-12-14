@@ -184,5 +184,3 @@ class AccountingDepartment extends Department {
 
 # Type vs Interface
 https://www.udemy.com/course/understanding-typescript/learn/lecture/16888310#overview
-- Interfaceはクラスの中に定義できる
-- 
