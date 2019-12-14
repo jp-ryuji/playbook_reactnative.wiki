@@ -157,6 +157,7 @@ class Product {
   }
 }
 ```
+- private propertyは、継承先のクラスではアクセス出来ない。
 
 # Misc.
 - readonly
