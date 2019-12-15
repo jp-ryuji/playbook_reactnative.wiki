@@ -191,3 +191,12 @@ https://www.udemy.com/course/understanding-typescript/learn/lecture/16888310#ove
 - interfaceは複数のクラスでシェアするために使われる。
 - structureを表現するためには、interfaceが一般的。
 - Interfaces describe objects (or function types) but can't store/ describe arbitrary types like union types.
+
+# Generics
+```typescript
+function merge<T, U>(objA: T, objB: U) {
+  return Object.assign(objA, objB);
+}
+
+const mergedObj = merge({ name: "Max", hobbies: ["Sports"] }, { age: 30 });
+```
