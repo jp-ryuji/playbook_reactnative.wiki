@@ -213,7 +213,13 @@ interface Lengthy {
   length: number;
 }
 
+// 
 function countAndDescribe<T extends Lengthy>(element: T) {
   ...
+}
+
+// https://www.udemy.com/course/understanding-typescript/learn/lecture/16894062#overview
+function extractAndConvert<T extends object, U extends keyof T>(obj: T, key: U) {
+  return obj[key];
 }
 ```
