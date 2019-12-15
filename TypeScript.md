@@ -207,4 +207,13 @@ const mergedObj = merge({ name: "Max", hobbies: ["Sports"] }, { age: 30 });
 function merge<T, U>(objA: T extends object, objB: U extends object) {
   ...
 }
+
+// https://www.udemy.com/course/understanding-typescript/learn/lecture/16894056#overview
+interface Lengthy {
+  length: number;
+}
+
+function countAndDescribe<T extends Lengthy>(element: T) {
+  ...
+}
 ```
