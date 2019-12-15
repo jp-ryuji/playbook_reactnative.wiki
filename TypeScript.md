@@ -201,4 +201,9 @@ function merge<T, U>(objA: T, objB: U) {
 }
 
 const mergedObj = merge({ name: "Max", hobbies: ["Sports"] }, { age: 30 });
+
+// constraints
+function merge<T, U>(objA: T extends object, objB: U extends object) {
+  ...
+}
 ```
