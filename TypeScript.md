@@ -193,6 +193,7 @@ https://www.udemy.com/course/understanding-typescript/learn/lecture/16888310#ove
 - Interfaces describe objects (or function types) but can't store/ describe arbitrary types like union types.
 
 # Generics
+https://www.udemy.com/course/understanding-typescript/learn/lecture/16894048#overview
 ```typescript
 function merge<T, U>(objA: T, objB: U) {
   return Object.assign(objA, objB);
