@@ -74,7 +74,7 @@ ReactDOM.render(<Button />, mountNode);
    }
      :
    onClick={props.selectNumber(number)}
-　　// props.selectNumber(number) ではなく this.onTitleChange が正しい気がするので要確認。
+   // props.selectNumber(number) ではなく this.onTitleChange が正しい気がするので要確認。
    // 何れにしても (5) を採用すれば良い。
 
    // (5)
