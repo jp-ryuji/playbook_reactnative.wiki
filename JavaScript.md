@@ -79,6 +79,7 @@ sports.push('basketball');
   - Array.prototype.filter()
   - Array.prototype.map()
   - Array.prototype.reduce()
+  - Array.prototype.ｓｐlice(id, 1) // 値を削除した配列を返す
 
 - spread 演算子を使う
   ```
