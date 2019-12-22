@@ -10,6 +10,7 @@
 - Store
   ```javascript
   const store = createStore(rootReducer);
+  store.getState();
   ```
 - Dispatching Action
 - Subscription
