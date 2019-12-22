@@ -1,6 +1,7 @@
 # Reduxの概念
 - Store
 - Reducer
+  - １つのRoot Reducerを持つ
 - Dispatching Action
 - Subscription
 
