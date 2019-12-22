@@ -52,6 +52,8 @@ ReactDOM.render(<Button />, mountNode);
 > (2) の例は↓の記事参照
 >
 > [qiitaの参考記事](https://qiita.com/TsutomuNakamura/items/72d8cf9f07a5a30be048#%E8%A3%9C%E8%B6%B3-arrow-function-%E3%81%AB%E3%82%88%E3%82%8Bbind-%E3%81%AE%E8%A8%98%E8%BC%89%E3%81%AE%E7%9C%81%E7%95%A5)
+
+> `props.<fn>` でアクセス可能のは、Functional component の中だから。Class-based component の場合は、`this.props.<fn>` となる。
   ```js
    // (1)
    // wrong
