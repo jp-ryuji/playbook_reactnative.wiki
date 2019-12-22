@@ -9,7 +9,7 @@
   ```
 - Store
   ```javascript
-  const store = createStore();
+  const store = createStore(rootReducer);
   ```
 - Dispatching Action
 - Subscription
