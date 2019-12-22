@@ -12,6 +12,7 @@
   const store = createStore(rootReducer);
   store.getState();
   ```
+  - actions.js
 - Dispatching Action
 - Subscription
 
