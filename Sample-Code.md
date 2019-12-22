@@ -4,10 +4,13 @@
 ```js
 // https://app.pluralsight.com/player?course=react-js-getting-started&author=samer-buna&name=react-js-getting-started-m1&clip=1
 class Button extends React.Component {
+  // old syntax
   // constructor(props) {
   //   super(props);
   //   this.state = { counter: 0 };
   // }
+  //
+  // modern syntax
   state = { counter: 0 };
 
   handleClick = () => {
