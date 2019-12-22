@@ -75,7 +75,7 @@ sports.push('basketball');
   ```
 - 新しいObjectや配列を作成する関数
   - Object.assign()
-  - Array.prototype.concat()
+  - Array.prototype.concat() // 値を追加した配列を返す
   - Array.prototype.filter()
   - Array.prototype.map()
   - Array.prototype.reduce()
