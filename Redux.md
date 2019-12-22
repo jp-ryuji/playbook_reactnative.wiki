@@ -2,8 +2,13 @@
 - Reducer
   - function
   - １つのRoot Reducerを持つ
-- Store
+  ```javascript
+  const rootReducer = (state, action) => {
+
+  };
   ```
+- Store
+  ```javascript
   const store = createStore();
   ```
 - Dispatching Action
