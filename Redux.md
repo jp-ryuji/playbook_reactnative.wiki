@@ -1,7 +1,11 @@
 # Reduxの概念
-- Store
 - Reducer
+  - function
   - １つのRoot Reducerを持つ
+- Store
+  ```
+  const store = createStore();
+  ```
 - Dispatching Action
 - Subscription
 
