@@ -74,6 +74,7 @@ sports.push('basketball');
   [ 0, 1, 2 ]
   ```
 - 新しいObjectや配列を作成する関数
+https://redux.js.org/recipes/structuring-reducers/immutable-update-patterns/
   - Object.assign()
   - Array.prototype.concat() // 値を追加した配列を返す
   - Array.prototype.filter()
