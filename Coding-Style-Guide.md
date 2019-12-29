@@ -4,3 +4,6 @@
 
 ### ESlint x Prettier
 https://www.kken.io/posts/prettier-eslint/
+
+### React
+- 可能な限り、functional componentsを使うこと。
