@@ -29,6 +29,8 @@ npx tsc --init
 
 # 実行
 node <js file>
+
+webpack --watch
 ```
 
 # this
