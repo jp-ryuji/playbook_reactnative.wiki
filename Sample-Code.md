@@ -59,16 +59,17 @@ ReactDOM.render(<Button />, mountNode);
 > `props.<fn>` でアクセス可能のは、Functional component の中だから。Class-based component の場合は、`this.props.<fn>` となる。
   ```js
    // (1)
-   // wrong
+   // wrong（即時実行されてしまう）
    onClick={props.selectNumber(number)}
 
    // (2)
    // correct, but it creates a new function every time it's called.
    onClick={() => props.selectNumber(number)}
+   onClick={(event) => props.selectNumber(number)} // ↑は、←と同じ。
 
    // (3)
-   // correct, but it creates a new function every time it's called.
-   onClick={props.selectNumber(number).bind(this}
+   // correct, but it creates a new function every time it's called.（これは嘘では？）
+   onClick={props.selectNumber(number).bind(this)}
 
    // (4)
    // better
