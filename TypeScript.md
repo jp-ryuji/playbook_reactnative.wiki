@@ -2,6 +2,9 @@
 - https://www.typescriptlang.org/docs/home.html
 - https://www.udemy.com/course/understanding-typescript
 
+# this
+- https://github.com/microsoft/TypeScript/wiki/'this'-in-TypeScript
+
 # 型
 ```typescript
 // boolean
