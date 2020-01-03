@@ -128,3 +128,6 @@ console.log((obj.b.e || {}).f);
 ```javascript
 throw new Error('...');
 ```
+
+# static
+インスタンス化しなくても、クラスの外からアクセス可能。
