@@ -227,7 +227,7 @@ interface Lengthy {
 }
 
 // 
-function countAndDescribe<T extends Lengthy>(element: T) {
+function countAndDescribe<T extends Lengthy>(element: T): [T, string] {
   ...
 }
 
