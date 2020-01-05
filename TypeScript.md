@@ -206,7 +206,7 @@ https://www.udemy.com/course/understanding-typescript/learn/lecture/16888310#ove
 
 # Generics
 ## Generic Function
-https://www.udemy.com/course/understanding-typescript/learn/lecture/16894048#overview
+[94. Creating a Generic Function](https://www.udemy.com/course/understanding-typescript/learn/lecture/16894048#overview)
 ```typescript
 function merge<T, U>(objA: T, objB: U) {
   return Object.assign(objA, objB);
