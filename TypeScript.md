@@ -200,7 +200,7 @@ class AccountingDepartment extends Department {
 
 # Type vs Interface
 https://www.udemy.com/course/understanding-typescript/learn/lecture/16888310#overview
-- interfaceは複数のクラスでシェアするために使われる。
+- interfaceは複数のクラスでシェアするために使われる（`class Foo implements <someInterface>`）。
 - structureを表現するためには、interfaceが一般的 （typeの方が union type 等を定義できてよりフレキシブルだが、interfaceの方が「型を定義する」という目的がより明確になる）。
 - Interfaces describe objects (or function types) but can't store/ describe arbitrary types like union types.
 
