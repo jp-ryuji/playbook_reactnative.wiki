@@ -111,6 +111,8 @@ sendRequest('Send this!', (response) => {
     // "outDir": "./",                        /* Redirect output structure to the directory. */
     // "rootDir": "./",                       /* Specify the root directory of input files. Use to control the output directory structure with --outDir. */
     // "removeComments": true,                /* Do not emit comments to output. */
+
+　　"noEmitOnError": false // デフォルトはfalse。trueにすると、TypeScriptでコンパイルエラーがある時に、JavaScriptのファイルを生成しない。
   }
 }
 ```
