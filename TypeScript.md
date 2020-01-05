@@ -214,9 +214,9 @@ function merge<T, U>(objA: T, objB: U) {
 
 const mergedObj = merge({ name: "Max", hobbies: ["Sports"] }, { age: 30 });
 
-// constraints
-// 片方の引数だけでも良い
-function merge<T, U>(objA: T extends object, objB: U extends object) {
+// constraints 
+// generics を使う時に、type を限定する。以下の例では、T を object に制限している。  
+function merge<T extends object, U>(objA: T, objB: U) {
   ...
 }
 
