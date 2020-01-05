@@ -179,7 +179,7 @@ class Product {
 # Misc.
 ## readonly
 ## Singleton pattern
-https://www.udemy.com/course/understanding-typescript/learn/lecture/16888290#overview
+[69. Singletons & Private Constructors](https://www.udemy.com/course/understanding-typescript/learn/lecture/16888290#overview)
 ```typescript
 class AccountingDepartment extends Department {
   private static instance: AccountingDepartment;
