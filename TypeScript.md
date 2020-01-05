@@ -140,6 +140,9 @@ const add = (a: number, b: number = 1) => a + b;
 
 # 関数
 - typeof
+  ```javascript
+  typeof foo === 'number'
+  ```
 
 # debug
 - `tsconfig.json`で`sourceMap: true`にして、ブラウザの`Sources`でbreak pointが打てるようになる。
