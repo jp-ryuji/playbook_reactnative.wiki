@@ -220,6 +220,7 @@ function merge<T extends object, U>(objA: T, objB: U) {
   ...
 }
 
+// generics が length を持っていることを保証する。
 // https://www.udemy.com/course/understanding-typescript/learn/lecture/16894056#overview
 interface Lengthy {
   length: number;
