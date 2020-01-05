@@ -8,7 +8,7 @@
 # 型
 ```typescript
 // boolean
-// number（no differentiations between integers or floats）
+// number （no differentiations between integers or floats）
 // string
 // 注意： The core primitive types in TypeScript are all lowercase.
 let a: boolean = true;
