@@ -205,6 +205,9 @@ https://www.udemy.com/course/understanding-typescript/learn/lecture/16888310#ove
 - Interfaces describe objects (or function types) but can't store/ describe arbitrary types like union types.
 
 # Generics
+
+型を気にしなくできる。
+
 ## Generic Function
 [94. Creating a Generic Function](https://www.udemy.com/course/understanding-typescript/learn/lecture/16894048#overview)
 ```typescript
