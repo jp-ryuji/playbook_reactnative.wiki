@@ -92,7 +92,6 @@ sendRequest('Send this!', (response) => {
 
     // watch mode
     tsc <file> -w
-    tsc -w
 
     // tsconfig.json作成
     // https://www.typescriptlang.org/docs/handbook/tsconfig-json.html
@@ -100,6 +99,7 @@ sendRequest('Send this!', (response) => {
     
     // tsc --init した後に、ファイル全部をコンパイルする
     tsc
+    tsc -w
     ```
   - Compiler Option
     > https://www.typescriptlang.org/docs/handbook/compiler-options.html
