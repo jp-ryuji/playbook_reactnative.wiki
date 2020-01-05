@@ -97,6 +97,9 @@ sendRequest('Send this!', (response) => {
     // tsconfig.json作成
     // https://www.typescriptlang.org/docs/handbook/tsconfig-json.html
     tsc --init
+    
+    // tsc --init した後に、ファイル全部をコンパイルする
+    tsc
     ```
   - Compiler Option
     > https://www.typescriptlang.org/docs/handbook/compiler-options.html
