@@ -1,5 +1,6 @@
 ### Property initializer syntax (instance level property) and Event handler
 - see more on [property initializer syntax](https://qiita.com/takaken/items/8375247778a51f5a42ff) and [this](https://github.com/jp-ryuji/my_react_js_tutorial/pull/1/commits/afce123db2f7384f913b7f4db3919f9d5f4efe9a) and [this](https://qiita.com/TsutomuNakamura/items/72d8cf9f07a5a30be048#%E8%A3%9C%E8%B6%B3-layout-%E3%82%B3%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%8D%E3%83%B3%E3%83%88%E3%81%AEbindthis-%E3%81%A8%E3%81%84%E3%81%86%E8%A8%98%E8%BF%B0%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+- Maybe [this one](https://reactjs.org/docs/handling-events.html) is the best?
 
 ```js
 // https://app.pluralsight.com/player?course=react-js-getting-started&author=samer-buna&name=react-js-getting-started-m1&clip=1
