@@ -39,7 +39,7 @@ webpack --watch
 
 # immutability
 ※参考: https://qiita.com/TsutomuNakamura/items/a78514a61ede444bd074#imutable-javascript
-> constに関して、ArrayやObjectは、referenceなので、アドレス番号が買われなければ良い。
+> constに関して、ArrayやObjectは、referenceなので、アドレス番号が変わらなければ良い。
 
 ```
 const sports = ['tennis'];
