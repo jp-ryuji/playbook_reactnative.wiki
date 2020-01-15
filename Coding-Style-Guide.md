@@ -1,5 +1,7 @@
 [Airbnb React/JSX Style Guide](https://github.com/airbnb/javascript/tree/master/react)
 
+[Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)
+
 ---
 
 ### ESlint x Prettier
