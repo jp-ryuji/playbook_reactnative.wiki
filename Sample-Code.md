@@ -198,3 +198,88 @@ const mapStateToProps = state => (libraries: state.libraries);
 
 - state
 影響範囲が、そのコンポーネント内の時だけ使える。
+
+```
+// constructor 内で bind する例。
+constructor(props) {
+  super(props);
+  this.state = {isToggleOn: true};
+  this.handleClick = this.handleClick.bind(this);
+}
+
+handleClick() {
+  this.setState(state => ({
+    isToggleOn: !state.isToggleOn
+  }));
+}
+
+onClick={this.handleClick}
+
+
+// with experimental `public class fields syntax`. This syntax is enabled by default in Create React App.
+handleClick = () => {
+  ...
+}
+
+onClick={(e) => this.deleteRow(id, e)}
+or
+onClick={this.deleteRow.bind(this, id)} // bind 内の this は null で良い？
+
+  
+// `public class fields syntax` を使わない場合、callback の中で arrow function を使うことも出来る。
+// 但し、この実装の問題は、このクラスが render されるたびに異なる callback が生成される。
+// ほとんどの場合、これは問題ないが、この callback が props として下位のコンポーネントに渡される場合、
+// re-render 回数が多くなる可能性がある。
+// constructor の中で bind するか、class fields syntax を使うことが望ましい。
+<button onClick={(e) => this.handleClick(e)}>
+
+
+
+https://stackoverflow.com/questions/48571948/pros-and-cons-of-using-reacts-life-cycle-methods-in-arrow-function-format
+life cycle mothods で arrow function は使うべきではない。
+arrow function が呼び出されるたびに、新しいオブジェクトが生成される。
+このことは、browser が同じエレメントを何度も生成する時に、同じ function を再利用することを妨げる。
+
+
+https://github.com/facebook/react/issues/10810#issuecomment-332067094
+arrow function はメソッドではなく、プロパティである。
+よって、prototype 中には存在しない。
+なので、browser の最適化が出来ない。
+TypeScript や babel with class properties plugin で、arrow function properties がサポートされているが、全て methods で書くことを推奨する（そうすれば、全て prototype の中に存在する）。
+もし、引数を渡されたりJSX element's propertyとして使われるなら、constructor で this.methodName = this.methodName.bind(this) して、shared prototype method の localバージョンを作れ。
+
+
+https://reactarmory.com/answers/when-to-use-arrow-functions
+arrow function は、function 内で this を再評価しない。これは、callback で渡された時にその挙動を予測しやすくする。
+this は、receiver object になる。
+つまり、obj.someMethod() とした時、someMethod 内の this の値は obj となる。someMethod がどこで定義されているかに関わらず。単に someMethod を呼んだ場合は、this は null になる。
+- bind を使うことで this を強制することが出来る。
+- function が arrow function の場合、this はそれが定義された場所の値に紐付けられる。
+
+method を callback で呼んだ場合、それがどう呼ばれるかはわからず、よって this の値も分からない。
+※arrow function を使わない限りは。
+
+arrow function 内の this は、function 内外で同じである。
+よって、arrow function を component’s render や lifecycle methods の中で使った場合、this.setState をそのまま使える。
+
+render の中で arrow function を使うと、render は呼び出されるたびに新しい function object を生成する。
+もし、props 経由で子コンポーネントに渡していると、PureComponent or shouldComponentUpdate に基づいた最適化は失敗する。
+
+
+https://blog.usejournal.com/arrow-functions-are-disrupting-react-components-63662d35f97b
+
+
+- constructor で this.someMethod = this.someMethod.bind(this); とするのを止めて、arrow function で定義する。
+- render の中で callback で呼ぶのを止めて、参照を渡す（arrow function で定義している段階で this は固定化されているので、bind には null を渡しています。参照してもらったページでは onClick={this.deleteRow.bind(this, id)} という風に this を渡していますが）。
+
+public class property syntax を使うと、state も以下のように定義出来ます。
+
+  // old syntax
+  constructor(props) {
+    super(props);
+    this.state = { counter: 0 };
+  }
+  
+  // modern syntax
+  state = { counter: 0 };
+```
