@@ -149,3 +149,81 @@ yarn global add flow-typed
 
 
 https://qiita.com/zaki-yama/items/3567b316f0fb62986809
+
+---
+
+eslint, prettier
+https://wemo.tech/3307
+※style lint に関するところは、まだ読んでいない。
+
+- 前提は、Prettier（code formatter）と ESLint を両方使う。
+- ESLint の設定ファイルは、JSON, JS形式で可能。JS形式のメリットは、コメントをつけられること。
+- VSCodeにESLintを入れる。以下、設定（eslintで設定画面を検索）。
+  - Eslint: Always Show Status
+  - Eslint: Enable
+  - デフォルトで、保存時のFixはOnになっている。
+    "editor.codeActionsOnSave": {
+        "source.fixAll.eslint": true
+    },
+  - VS CodeのJSフォーマットをオフにしておく。JavaScript › Format: Enableのチェックを外しておく。
+  - Prettierの拡張機能はVS Codeに入れなくて良い（eslint-plugin-prettier を使っている場合？）。
+
+```
+npm i -D eslint eslint-plugin-prettier eslint-config-prettier
+
+// eslint-plugin-prettier -> ESLint上でPrettierを動かすためのプラグイン。
+// eslint-config-prettier -> ESLintとPrettierで競合するルールを無効にするための構成ファイル。
+
+// prettier-eslint というのもあるが、メンテされていないし使わない。Prettierの処理後にESLintに渡す。
+```
+
+- configの設定（.eslintrc.js）
+  - Prettier側とESLint側で設定ファイルの中身が矛盾しないように注意する。
+
+```
+// abn-api (node版）を少し変えたもの
+
+module.exports = {
+  root: true,
+  env: {
+    node: true,
+    es2020: true
+  },
+  parserOptions: {
+    parser: '@typescript-eslint/parser',
+    sourceType: "module"
+  },
+  extends: [
+    'eslint:recommended',
+    'plugin:@typescript-eslint/eslint-recommended',
+    'plugin:@typescript-eslint/recommended',
+    'prettier/@typescript-eslint',
+    'plugin:prettier/recommended'  // これが最後に来るようにする、という話があるが、abn-api ではこの↑のものと逆になっている。
+  ],
+  plugins: [
+    '@typescript-eslint'
+  ],
+  rules: {
+    "prettier/prettier": [  // ここでprettierの設定を上書く
+      'error',
+      {
+        singleQuote: true,
+        trailingComma: 'es5',
+        semi: false
+      }
+    ]
+  },
+};
+
+// 以下、fabのextends部分。
+  "extends": [
+    "plugin:@typescript-eslint/eslint-recommended",
+    "plugin:@typescript-eslint/recommended",
+    "prettier",
+    "prettier/@typescript-eslint",
+    "plugin:prettier/recommended"
+  ],
+```
+
+vim (ALE) の設定
+https://qiita.com/sigwyg/items/ebb21ef70550cee7a163#ale
