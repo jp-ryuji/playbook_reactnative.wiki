@@ -199,6 +199,8 @@ const mapStateToProps = state => (libraries: state.libraries);
 - state
 影響範囲が、そのコンポーネント内の時だけ使える。
 
+---
+
 ```
 // constructor 内で bind する例。
 constructor(props) {
