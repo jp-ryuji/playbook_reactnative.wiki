@@ -24,4 +24,6 @@ The goal of this is to help developers write **readable, maintainable and perfor
   - [ ] Store necessary data on the local instead of fetching the data from the server? ([see more](http://www.reactnativeexpress.com/persistence))
 
 ### ENV
-> 環境変数は.envに書いておくと特に設定しなくても読み込んでくれる。ただし、変数名の前にREACT_APP_をつけておく必要がある。
+> create-react-appを使った場合、環境変数は.envに書いておくと特に設定しなくても読み込んでくれる。ただし、変数名の前にREACT_APP_をつけておく必要がある。
+>
+> 例外あり: https://create-react-app.dev/docs/advanced-configuration/
