@@ -148,3 +148,6 @@ throw new Error('...');
 
 # frontend validation?
 - https://ealush.com/vest/#/
+
+# Admin
+- https://github.com/SoftwareBrothers/admin-bro
