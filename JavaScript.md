@@ -152,3 +152,6 @@ throw new Error('...');
 # Admin
 https://www.npmtrends.com/admin-bro-vs-react-admin-vs-admin-lte
 - https://github.com/SoftwareBrothers/admin-bro
+
+# project guideline
+- https://github.com/elsewhencode/project-guidelines
