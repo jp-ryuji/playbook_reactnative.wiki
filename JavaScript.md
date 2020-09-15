@@ -155,3 +155,6 @@ https://www.npmtrends.com/admin-bro-vs-react-admin-vs-admin-lte
 
 # project guideline
 - https://github.com/elsewhencode/project-guidelines
+
+# frontend checklist
+- https://frontendchecklist.io/
