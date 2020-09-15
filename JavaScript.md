@@ -144,3 +144,7 @@ throw new Error('...');
 
 # react hooks
 - https://github.com/alibaba/hooks
+- https://swr.vercel.app/
+
+# frontend validation?
+- https://ealush.com/vest/#/
