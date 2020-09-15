@@ -158,3 +158,6 @@ https://www.npmtrends.com/admin-bro-vs-react-admin-vs-admin-lte
 
 # frontend checklist
 - https://frontendchecklist.io/
+
+# NodeJS best practices
+https://github.com/goldbergyoni/nodebestpractices
