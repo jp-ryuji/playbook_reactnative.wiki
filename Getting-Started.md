@@ -41,6 +41,7 @@
             
             // The following is same as above.
             // return <Text>Hello {props.name}</Text>;
+　　　　　　　// 複数行に渡る場合は、return ( ... ) とする必要がある。
           };
           ```
         - Class Component
