@@ -31,16 +31,16 @@
           // import HelloWorld from 'HelloWorld/HelloWorld';
 
           function HelloWorld(props) {
-            return <Text>Hello {this.props.name}</Text>
+            return <Text>Hello {props.name}</Text>
           end
 
           const HelloWorld = (props) => {
             return (
-              <Text>Hello {this.props.name}</Text>
+              <Text>Hello {props.name}</Text>
             );
             
             // The following is same as above.
-            // return <Text>Hello {this.props.name}</Text>;
+            // return <Text>Hello {props.name}</Text>;
           };
           ```
         - Class Component
