@@ -25,6 +25,8 @@
       - State Life Cycle (e.g. `componentDidMount`, `componentWillUnmount`, `componentWillMount`)
       - Functional Component, Class Component (They should return one component)
         > Use a class component when `State`, `Refs`, `Lifecycle methods` and `Child functions (for performance)` are needed. Use a function component everywhere else.
+        >
+        > But with React Hooks, you can access `State` in functional components.
         - Function Component
           ```js
           // 以下を import する時は、以下のように大文字で始めること。react が提供するコンポーネントが小文字始まりなので、カスタムエレメントは大文字始まりで区別する。
@@ -35,13 +37,13 @@
           end
 
           const HelloWorld = (props) => {
-            return (
+            return ( // 複数行に渡る場合は、return ( ... ) とする必要がある。
               <Text>Hello {props.name}</Text>
             );
             
             // The following is same as above.
             // return <Text>Hello {props.name}</Text>;
-　　　　　　　// 複数行に渡る場合は、return ( ... ) とする必要がある。
+
           };
           ```
         - Class Component
