@@ -27,7 +27,7 @@
         > Use a class component when `State`, `Refs`, `Lifecycle methods` and `Child functions (for performance)` are needed. Use a function component everywhere else.
         - Function Component
           ```js
-          // 以下を import する時は、以下のように大文字で始めること。react が提供するコンポーネントが小文字始まりなので、カスタムコンポーネントは大文字始まりで区別する。
+          // 以下を import する時は、以下のように大文字で始めること。react が提供するコンポーネントが小文字始まりなので、カスタムエレメントは大文字始まりで区別する。
           // import HelloWorld from 'HelloWorld/HelloWorld';
 
           function HelloWorld(props) {
