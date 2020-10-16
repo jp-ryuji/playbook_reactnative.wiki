@@ -31,7 +31,7 @@
             return <Text>Hello {this.props.name}</Text>
           end
 
-          const HelloWorld = props => {
+          const HelloWorld = (props) => {
             return (
               <Text>Hello {this.props.name}</Text>
             );
