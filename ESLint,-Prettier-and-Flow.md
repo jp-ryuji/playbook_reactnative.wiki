@@ -170,6 +170,8 @@ https://wemo.tech/3307
 
 ```
 npm i -D eslint eslint-plugin-prettier eslint-config-prettier
+// or
+yarn add -D eslint eslint-plugin-prettier eslint-config-prettier
 
 // eslint-plugin-prettier -> ESLint上でPrettierを動かすためのプラグイン。
 // eslint-config-prettier -> ESLintとPrettierで競合するルールを無効にするための構成ファイル。
