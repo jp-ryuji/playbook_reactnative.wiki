@@ -78,7 +78,7 @@ git commit -m 'Enable eslint to work on precommit'
     "max-len": [2, { "code": 150, "ignoreComments": true }],
     "no-console": 0,
     "no-underscore-dangle": 0,
-    "no-unused-vars": [2, { "argsIgnorePattern": "^_" }],
+    "no-unused-vars": [2, { "argsIgnorePattern": "^_", "varsIgnorePattern": "^_" }],
     "prefer-destructuring": [2, { "VariableDeclarator": { "object": true, "array": false }}]
   }
 }
