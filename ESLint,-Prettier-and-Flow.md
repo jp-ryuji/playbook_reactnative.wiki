@@ -101,6 +101,8 @@ git commit -m 'Enable eslint to work on precommit'
 > Add `--no-verify` to bypass: `git commit -m '<message>' --no-verify`
 
 ### For React Native
+`0 = off, 1 = warn, 2 = error`
+
 https://blog.aurity.co/creating-react-native-app-boilerplate-with-flow-jest-enzyme-prettier-and-eslint-cefdbce3b3d
 - .eslintrc.json
 ```js
