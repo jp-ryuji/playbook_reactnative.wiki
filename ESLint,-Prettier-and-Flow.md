@@ -69,17 +69,13 @@ git commit -m 'Enable eslint to work on precommit'
     "prettier"
   ],
   "rules": {
-    "prettier/prettier": [2, {
+    "prettier/prettier": ["error", {
       "singleQuote": true,
       "bracketSpacing": true,
-      "printWidth": 150
     }],
-    "func-names": [2, "as-needed"],
-    "max-len": [2, { "code": 150, "ignoreComments": true }],
-    "no-console": 0,
-    "no-underscore-dangle": 0,
-    "no-unused-vars": [2, { "argsIgnorePattern": "^_", "varsIgnorePattern": "^_" }],
-    "prefer-destructuring": [2, { "VariableDeclarator": { "object": true, "array": false }}]
+    "no-console": ["warn"],
+    "no-unused-vars": ["error", { "argsIgnorePattern": "^_", "varsIgnorePattern": "^_" }],
+    "prefer-destructuring": ["error", { "VariableDeclarator": { "object": true, "array": false }}]
   }
 }
 ```
