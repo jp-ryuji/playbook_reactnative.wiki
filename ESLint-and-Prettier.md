@@ -140,14 +140,6 @@ https://blog.aurity.co/creating-react-native-app-boilerplate-with-flow-jest-enzy
 }
 ```
 
-## Flow
-```
-yarn global add flow-typed
-```
-
-
-https://qiita.com/zaki-yama/items/3567b316f0fb62986809
-
 ---
 
 eslint, prettier
